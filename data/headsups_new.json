@@ -1,4 +1,25 @@
 {
- "updated": "2026-11-28T15:35:23+00:00",
- "items": []
+ "updated": "2026-11-29T15:37:52+00:00",
+ "items": [
+  {
+   "id": "4368bdf05e929a8e",
+   "district": "Johnson County Central Public Schools",
+   "state": "NE",
+   "leaid": "3100176",
+   "source": "Board meeting",
+   "meeting": "May 2015",
+   "date": "2026-11-29",
+   "url": "https://www.jccentral.org/vimages/shared/vnews/stories/46a68013eb92d/May%2015%20Minutes.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "tutors"
+   ],
+   "snippet": "...(Certificated Cotnracts), 4111 (Professional Contracts), 4120 (Probationary Teachers), 4121 (Certificated Employees), 4130 (Assignment of Duties), 4131 (Agents-Tutors), 4132 (Student Teachers), and 4133 (Substitute Teachers). Roll call vote:...",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29"
+  }
+ ]
 }

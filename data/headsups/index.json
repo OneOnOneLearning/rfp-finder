@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:35:23+00:00",
+ "updated": "2026-11-29T15:37:52+00:00",
  "states": {
   "AK": {
    "count": 31,
@@ -110,7 +110,7 @@
    "hot": 0
   },
   "NE": {
-   "count": 49,
+   "count": 50,
    "hot": 0
   },
   "NH": {
@@ -201,9 +201,9 @@
  "sources": 6723,
  "checked_ever": 6723,
  "run": {
-  "problem": 301,
-  "ok": 970,
-  "skipped": 107
+  "ok": 544,
+  "problem": 240,
+  "skipped": 111
  },
- "new": 0
+ "new": 1
 }
