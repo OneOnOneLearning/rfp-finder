@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:37:52+00:00",
+ "updated": "2026-11-30T18:23:34+00:00",
  "states": {
   "AK": {
    "count": 31,
@@ -82,8 +82,8 @@
    "hot": 0
   },
   "MI": {
-   "count": 346,
-   "hot": 22
+   "count": 354,
+   "hot": 24
   },
   "MN": {
    "count": 126,
@@ -201,9 +201,9 @@
  "sources": 6723,
  "checked_ever": 6723,
  "run": {
-  "ok": 544,
-  "problem": 240,
-  "skipped": 111
+  "ok": 3693,
+  "problem": 838,
+  "skipped": 117
  },
- "new": 1
+ "new": 8
 }

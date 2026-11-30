@@ -1,25 +1,169 @@
 {
- "updated": "2026-11-29T15:37:52+00:00",
+ "updated": "2026-11-30T18:23:34+00:00",
  "items": [
   {
-   "id": "4368bdf05e929a8e",
-   "district": "Johnson County Central Public Schools",
-   "state": "NE",
-   "leaid": "3100176",
+   "id": "2ecd90352777132b",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
    "source": "Board meeting",
-   "meeting": "May 2015",
-   "date": "2026-11-29",
-   "url": "https://www.jccentral.org/vimages/shared/vnews/stories/46a68013eb92d/May%2015%20Minutes.pdf",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": true,
+   "terms": [
+    "math intervention",
+    "reading intervention"
+   ],
+   "snippet": "Middle School: \u25cf Regularly scheduled Data Dialogues and Planning Meetings \u25cf Regularly scheduled Child Study Team Meetings \u25cf Math Intervention (pre-teaching concepts and remediation) \u25cf AARI Reading Intervention \u25cf Brainspring training for teachers \u25cf Adoption of new ELA curriculum \u25cf Use of IXL for ELA and Math \u25cf Updated M...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "26c0f8f7cdf30f8d",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
+   "source": "Board meeting",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": true,
+   "terms": [
+    "paraprofessionals"
+   ],
+   "snippet": "...e changes to increasing ratio of hiring multicultural staff members who are representative of our student ethnic and LGBTQIA+ population. All staff \u2013 teachers, paraprofessionals, secretaries, bus drivers, administrators, etc. Districtwide:...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "75e80695f3488dd8",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
+   "source": "Board meeting",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "reading intervention"
+   ],
+   "snippet": "High School (continued): \u25cf Math Team teacher role expanded to support math and chemistry classes \u25cf Reading Intervention classes to build functional literacy skills \u25cf Creation of multiple levels of algebra to support students where their needs are \u25cf Creation of cross-curricular Zoo Math \u25cf PLC groups focused on powerful...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "7f35c279407017d7",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
+   "source": "Board meeting",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "tutoring"
+   ],
+   "snippet": "Document strategies that positively impact subgroups. Elementary \u25cf Student-to-student mentor programs \u25cf Before and after school tutoring for general education, ESL, and Special Education students \u25cf Building wide engagement of Capturing Kids Hearts (AMS) \u25cf Working closely with the SWARM leaders from AHS to connect with...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "90310ccc37c83394",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
+   "source": "Board meeting",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "tutoring"
+   ],
+   "snippet": "...schedules reflect expectations for bell to bell teaching and minutes each core subject area must be taught. Elementary schools offer before and/or after school tutoring and subject specific camps. Middle School:...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "9b1f4750068543d9",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
+   "source": "Board meeting",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "categories": [
+    "Services",
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "reading intervention",
+    "reading coach"
+   ],
+   "snippet": "\u25cf Used IRIPs to communicate progress regarding reading achievement \u25cf Students scoring below the 25 percentile on the NWEA reading assessment received reading intervention \u25cf Teachers Assisting Teachers team meets each Wednesday throughout the school year to create success plans for students who are struggling (Woodland...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "0c7f53032353de13",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
+   "source": "Board meeting",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "tutoring"
+   ],
+   "snippet": "...promoted them to the student body ahead of time to build excitement \u25cb Spirit Weeks / Spirit Days \u25cb PTO assemblies and activities \u25cf Expanded the availability of tutoring for students who may have reservations about attending school because of academic struggles \u25cf Added additional community events including Reading Night...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "69727a59f0567f37",
+   "district": "Avondale School District",
+   "state": "MI",
+   "leaid": "2603690",
+   "source": "Board meeting",
+   "meeting": "Board Priority Goals",
+   "date": "2026-11-30",
+   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
    "categories": [
     "New positions"
    ],
    "hot": false,
    "terms": [
-    "tutors"
+    "interventionists",
+    "paraprofessionals"
    ],
-   "snippet": "...(Certificated Cotnracts), 4111 (Professional Contracts), 4120 (Probationary Teachers), 4121 (Certificated Employees), 4130 (Assignment of Duties), 4131 (Agents-Tutors), 4132 (Student Teachers), and 4133 (Substitute Teachers). Roll call vote:...",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29"
+   "snippet": "Data analysis is critical and follows a systematic approach: \u25cf Data meetings are attended by classroom teachers, paraprofessionals and interventionists \u25cf Staff reviews individual assessment data as well as grade-level data \u25cf Student growth and grade-level trends create a focus for discussion \u25cf Supports and strategies f...",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   }
  ]
 }
