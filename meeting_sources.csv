@@ -2824,9 +2824,9 @@ MI,2636120,White Pigeon Community Schools,boardpage,https://www.wpcschools.org/b
 MI,2604020,Bark River-Harris School District,boardpage,https://www.brhschools.org/district/school_board,no
 MI,2604020,Bark River-Harris School District,funding,https://www.brhschools.org/for_parents___students/elementary_school/school_improvement,no
 MI,2622470,Manistique Area Schools,boardpage,https://manistiqueschools.org/board-of-education,no
+MI,2601920,Addison Community Schools,boardpage,https://www.addisonschools.org/board-of-ed/,no
 MI,2607040,Brown City Community School District,boardpage,https://www.browncityschools.org/board-of-education,no
 MI,2607040,Brown City Community School District,funding,https://www.browncityschools.org/title-1,no
-MI,2601920,Addison Community Schools,boardpage,https://www.addisonschools.org/board-of-ed/,no
 MI,2622860,Marlette Community Schools,boardpage,https://www.marletteschools.org/page/board-of-education,no
 MI,2629400,Reading Community Schools,boardpage,https://www.readingrangers.org/about-us/board-of-education/,no
 MI,2636390,Whittemore-Prescott Area Schools,boarddocs,https://go.boarddocs.com/mi/wpas/Board.nsf/goto?open&id=C5JRT75DE77E,no
@@ -3929,6 +3929,7 @@ NY,3610890,Fairport Central School District,boarddocs,https://go.boarddocs.com/n
 NY,3610890,Fairport Central School District,funding,https://www.fairport.org/36672_2,no
 NY,3616620,Lakeland Central School District,boardpage,https://www.lakelandschools.org/board_of_education/about_the_board_of_education/index.php,no
 NY,3616620,Lakeland Central School District,funding,https://www.lakelandschools.org/community/federal_grants_application_and_spending_plan_.php,no
+NY,3608160,Connetquot Central School District,boarddocs,https://go.boarddocs.com/ny/ccsdli/Board.nsf/vpublic?open,no
 NY,3610980,Farmingdale Union Free School District,boardpage,https://www.farmingdaleschools.org/board-of-education,no
 NY,3619020,Bellmore-Merrick Central High School District,boardpage,https://www.bellmoreschools.org/page/board-of-education,no
 NY,3615570,Ithaca City School District,boarddocs,https://go.boarddocs.com/ny/icsd/Board.nsf/goto?open&id=A4YNQM611043,no
@@ -4736,6 +4737,8 @@ OK,4023550,Pauls Valley Public Schools,boardpage,https://www.paulsvalleyschools.
 OK,4016590,Kingston Public Schools,funding,https://kingstonschools.net/school-improvement-plan/,no
 OK,4015210,Hugo Public Schools,boardpage,https://www.hugoschools.com/36796_1,no
 OK,4015210,Hugo Public Schools,funding,https://www.hugoschools.com/122755_2,no
+OK,4000802,North Rock Creek Public School,boardpage,https://www.northrockland.org/board-of-education,no
+OK,4000802,North Rock Creek Public School,funding,https://www.northrockland.org/arp-esser-budgets-and-amendments,no
 OK,4017880,Little Axe Public Schools,boardpage,https://www.littleaxeps.org/page/board-of-education1,no
 OK,4004020,Berryhill Public Schools,boardpage,https://www.berryhillschools.org/district/board-of-education,no
 OK,4015840,Jones Public Schools,boardpage,https://www.jonesk12.org/school-board,no
@@ -6161,8 +6164,8 @@ TX,4813200,Cayuga Independent School District,boardpage,https://www.cayugaisd.co
 TX,4815600,Crawford Independent School District,boardpage,https://simbli.eboardsolutions.com/index.aspx?s=4047,yes
 TX,4815600,Crawford Independent School District,funding,https://www.crawfordschools.org/page/esser,no
 TX,4824240,Iola Independent School District,boardpage,https://www.iolaisd.net/school-board,no
-TX,4842690,Three Rivers Independent School District,boardpage,https://www.trisd.org/page/school-board,no
 TX,4822050,Hale Center Independent School District,boarddocs,https:// https://go.boarddocs.com/mi/hale/Board.nsf/Public,no
+TX,4842690,Three Rivers Independent School District,boardpage,https://www.trisd.org/page/school-board,no
 TX,4822590,Harper Independent School District,boardpage,https://www.harperisd.net/36157_3,no
 TX,4822590,Harper Independent School District,funding,https://www.harperisd.net/36164_3,no
 TX,4841670,Stratford Independent School District,boardpage,https://www.stratfordisd.net/board-of-trustees,no

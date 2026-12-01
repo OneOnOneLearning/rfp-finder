@@ -1,169 +1,109 @@
 {
- "updated": "2026-11-30T18:23:34+00:00",
+ "updated": "2026-12-01T09:05:45+00:00",
  "items": [
   {
-   "id": "2ecd90352777132b",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
+   "id": "f176f84a0a221375",
+   "district": "Port Clinton City School District",
+   "state": "OH",
+   "leaid": "3904465",
    "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "meeting": "September-26-2023-meeting minutes.pdf",
+   "date": "2026-12-01",
+   "url": "https://www.portclinton.com/September-26-2023-Council-Minutes-092723.pdf?t=202508191127230",
    "categories": [
-    "Services"
-   ],
-   "hot": true,
-   "terms": [
-    "math intervention",
-    "reading intervention"
-   ],
-   "snippet": "Middle School: \u25cf Regularly scheduled Data Dialogues and Planning Meetings \u25cf Regularly scheduled Child Study Team Meetings \u25cf Math Intervention (pre-teaching concepts and remediation) \u25cf AARI Reading Intervention \u25cf Brainspring training for teachers \u25cf Adoption of new ELA curriculum \u25cf Use of IXL for ELA and Math \u25cf Updated M...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
-  },
-  {
-   "id": "26c0f8f7cdf30f8d",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
-   "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
-   "categories": [
-    "New positions"
-   ],
-   "hot": true,
-   "terms": [
-    "paraprofessionals"
-   ],
-   "snippet": "...e changes to increasing ratio of hiring multicultural staff members who are representative of our student ethnic and LGBTQIA+ population. All staff \u2013 teachers, paraprofessionals, secretaries, bus drivers, administrators, etc. Districtwide:...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
-  },
-  {
-   "id": "75e80695f3488dd8",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
-   "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
-   "categories": [
-    "Services"
+    "Funding"
    ],
    "hot": false,
    "terms": [
-    "reading intervention"
+    "grant funds"
    ],
-   "snippet": "High School (continued): \u25cf Math Team teacher role expanded to support math and chemistry classes \u25cf Reading Intervention classes to build functional literacy skills \u25cf Creation of multiple levels of algebra to support students where their needs are \u25cf Creation of cross-curricular Zoo Math \u25cf PLC groups focused on powerful...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "snippet": "...rban forest management plan across the local government jurisdictions to ensure benefits continue in perpetuity. The City will receive the vast majority of the grant funds, approximately $700,000 for the five-year grant period. The City is awaiting an update of the Electric Vehicle Charging Stations grant from the U.S....",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
-   "id": "7f35c279407017d7",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
+   "id": "536200ca3cd3c405",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
    "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
-   "categories": [
-    "Services"
-   ],
-   "hot": false,
-   "terms": [
-    "tutoring"
-   ],
-   "snippet": "Document strategies that positively impact subgroups. Elementary \u25cf Student-to-student mentor programs \u25cf Before and after school tutoring for general education, ESL, and Special Education students \u25cf Building wide engagement of Capturing Kids Hearts (AMS) \u25cf Working closely with the SWARM leaders from AHS to connect with...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
-  },
-  {
-   "id": "90310ccc37c83394",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
-   "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
-   "categories": [
-    "Services"
-   ],
-   "hot": false,
-   "terms": [
-    "tutoring"
-   ],
-   "snippet": "...schedules reflect expectations for bell to bell teaching and minutes each core subject area must be taught. Elementary schools offer before and/or after school tutoring and subject specific camps. Middle School:...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
-  },
-  {
-   "id": "9b1f4750068543d9",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
-   "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "meeting": "Regular meeting",
+   "date": "2026-12-01",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220118-1.pdf",
    "categories": [
     "Services",
     "New positions"
    ],
-   "hot": false,
+   "hot": true,
    "terms": [
-    "reading intervention",
-    "reading coach"
+    "tutoring services",
+    "tutor",
+    "tutors"
    ],
-   "snippet": "\u25cf Used IRIPs to communicate progress regarding reading achievement \u25cf Students scoring below the 25 percentile on the NWEA reading assessment received reading intervention \u25cf Teachers Assisting Teachers team meets each Wednesday throughout the school year to create success plans for students who are struggling (Woodland...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "snippet": "...d) Approval of Home Instruction Tutor* It is recommended that the Board approve the following Home Instruction Tutor (Home Instruction Tutors provide temporary tutoring services on an as- needed basis):...",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
-   "id": "0c7f53032353de13",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
+   "id": "c62b3016c51a5697",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
    "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-01",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220222Web.pdf",
    "categories": [
-    "Services"
+    "Funding"
    ],
    "hot": false,
    "terms": [
-    "tutoring"
+    "federal funds",
+    "grant funds"
    ],
-   "snippet": "...promoted them to the student body ahead of time to build excitement \u25cb Spirit Weeks / Spirit Days \u25cb PTO assemblies and activities \u25cf Expanded the availability of tutoring for students who may have reservations about attending school because of academic struggles \u25cf Added additional community events including Reading Night...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "snippet": "...ING 2271 - COLLEGE CREDIT PLUS PROGRAM 2370.01 - BLENDED LEARNING 5511 - DRESS AND GROOMING 5772 - WEAPONS 6110 - GRANT FUNDS 6114 - COST PRINCIPLES - SPENDING FEDERAL FUNDS 6325 - PROCUREMENT - FEDERAL GRANTS/FUNDS 6423 - USE OF CREDIT CARDS 7217 - WEAPONS 8500 - FOOD SERVICES 13....",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   },
   {
-   "id": "69727a59f0567f37",
-   "district": "Avondale School District",
-   "state": "MI",
-   "leaid": "2603690",
+   "id": "f1720e62ced42bed",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
    "source": "Board meeting",
-   "meeting": "Board Priority Goals",
-   "date": "2026-11-30",
-   "url": "https://avondale-cdn.fxbrt.com/downloads/boe/board_of_education_goals_update_june_4__2024.pdf",
+   "meeting": "Special Board Meeting (March 8)",
+   "date": "2026-12-01",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220308SpecMtg3.pdf",
    "categories": [
-    "New positions"
+    "Funding"
    ],
    "hot": false,
    "terms": [
-    "interventionists",
-    "paraprofessionals"
+    "esser"
    ],
-   "snippet": "Data analysis is critical and follows a systematic approach: \u25cf Data meetings are attended by classroom teachers, paraprofessionals and interventionists \u25cf Staff reviews individual assessment data as well as grade-level data \u25cf Student growth and grade-level trends create a focus for discussion \u25cf Supports and strategies f...",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30"
+   "snippet": "7. Use of ESSER Funds 8....",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
+  },
+  {
+   "id": "1ce8daf79dfe9ec9",
+   "district": "North Rock Creek Public School",
+   "state": "OK",
+   "leaid": "4000802",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-01",
+   "url": "https://www.northrockland.org/arp-esser-budgets-and-amendments",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "arp esser"
+   ],
+   "snippet": "ARP ESSER Budgets & Amendments - Google Docs...",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01"
   }
  ]
 }
