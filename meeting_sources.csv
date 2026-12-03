@@ -348,8 +348,8 @@ AZ,0403500,Globe Unified District,boarddocs,https://go.boarddocs.com/az/globe/Bo
 AZ,0404060,Kayenta Unified District,boardpage,https://www.kayenta.k12.az.us/page/governing-board,no
 AZ,0404060,Kayenta Unified District,funding,https://www.kayenta.k12.az.us/page/federal-programs,no
 AZ,0405320,Morenci Unified District,boarddocs,https://go.boarddocs.com/az/morenci/Board.nsf/Public,no
-AZ,0407130,Round Valley Unified District,boardpage,https://simbli.eboardsolutions.com/Index.aspx?S=36030400,yes
 AZ,0400212,Benson Unified School District,boardpage,https://www.bensonusd.org/en-US/pages/bb059ea7-a770-4ea1-b544-fa1c059389f2,no
+AZ,0407130,Round Valley Unified District,boardpage,https://simbli.eboardsolutions.com/Index.aspx?S=36030400,yes
 AZ,0409190,Wickenburg Unified District,boardpage,https://www.wickenburgschools.org/governing-board/about-the-board,no
 AZ,0408550,Toltec Elementary District,boarddocs,https://go.boarddocs.com/az/toltecsd/Board.nsf/Public,no
 AZ,0403950,Indian Oasis-Baboquivari Unified District,boardpage,https://www.busd40.org/school-board,no
@@ -761,8 +761,8 @@ CA,0626220,Mountain View Elementary School District,boardpage,https://www.mtnvie
 CA,0614700,Fruitvale Elementary School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031121,yes
 CA,0611280,Dixon Unified School District,boardpage,http://dixon-ca.granicus.com/ViewPublisher.php?view_id=3,yes
 CA,0600061,Riverbank Unified School District,boardpage,https://assistive.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030404,yes
-CA,0604110,Bassett Unified School District,boardpage,https://Simbli.eboardsolutions.com/csba/bassettusd,yes
 CA,0603270,Arvin Union School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030807,yes
+CA,0604110,Bassett Unified School District,boardpage,https://Simbli.eboardsolutions.com/csba/bassettusd,yes
 CA,0607140,Cambrian Elementary School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36031579,yes
 CA,0607140,Cambrian Elementary School District,funding,https://www.cambriansd.org/departments/educational-services/learning-recovery-emergency-block-grant,no
 CA,0632040,Redding Elementary School District,funding,https://www.redding.com/story/news/local/2026/12/01/redding-weighs-720k-for-good-news-rescue-missions-homeless-center/93019109007/,no
@@ -887,8 +887,8 @@ CA,0643200,Wright Elementary School District,boardpage,https://simbli.eboardsolu
 CA,0617040,Hermosa Beach City Elementary School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030645,yes
 CA,0617040,Hermosa Beach City Elementary School District,funding,https://www.hbcsd.org/apps/pages/index.jsp?uREC_ID=2166384&type=d&pREC_ID=2176151,no
 CA,0620910,Larkspur Elementary School District,boardpage,https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031975,yes
-CA,0622890,Los Nietos Elementary School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030313,yes
 CA,0605240,Black Oak Mine Unified School District,boardpage,https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031428,yes
+CA,0622890,Los Nietos Elementary School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030313,yes
 CA,0600044,Healdsburg Unified School District,boardpage,https://www.husd.com/apps/pages/index.jsp?uREC_ID=3779919&type=d&pREC_ID=2447102,no
 CA,0618990,John Swett Unified School District,boardpage,https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030273,yes
 CA,0642810,Wilsona Elementary School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030792,yes
@@ -1120,7 +1120,7 @@ CT,0904530,Thompson School District,boardpage,https://thompsonschools.diligent.c
 CT,0904530,Thompson School District,funding,https://www.tsd.org/boe/policy/a/aed-r,no
 CT,0900570,Brooklyn School District,boardpage,https://brooklynct.portal.civicclerk.com/?category_id=31,yes
 CT,0901170,East Granby School District,boardpage,https://www.egsd.org/page/board-of-education,no
-CT,0903510,Redding School District,boardpage,https://www.google.com/url?q=https%3A%2F%2Fsimbli.eboardsolutions.com%2FSB_Meetings%2FSB_MeetingListing.aspx%3FS%3D36030361&sa=D&sntz=1&usg=AOvVaw0jdzwozXdppPVTo5kKaBiW,yes
+CT,0903510,Redding School District,boardpage,https://www.reddingschools.net/school_board,no
 CT,0904500,Thomaston School District,boardpage,https://www.thomastonschools.org/board-of-education,no
 CT,0903530,Regional School District 12,boardpage,https://www.region-12.org/board-of-education,no
 CT,0905370,Woodstock School District,boardpage,https://www.woodstockschools.org/school-board,no
@@ -1393,10 +1393,10 @@ GA,1305760,Wilkes County School District,boardpage,https://simbli.eboardsolution
 GA,1305760,Wilkes County School District,funding,https://www.wilkes.k12.ga.us/page/federal-programs,no
 GA,1301260,Clinch County School District,boardpage,https://simbli.eboardsolutions.com/index.aspx?s=4039,yes
 GA,1301260,Clinch County School District,funding,https://www.clinchcounty.com/departments/federal-programs,no
-GA,1304470,Schley County School District,boardpage,https://simbli.eboardsolutions.com/index.aspx?s=4141,yes
-GA,1304470,Schley County School District,funding,https://www.schleyk12.org/page/federal-programs,no
 GA,1303330,Lincoln County School District,boardpage,https://simbli.eboardsolutions.com/Index.aspx?S=36030862,yes
 GA,1303330,Lincoln County School District,funding,https://www.lincolncountyschools.org/page/federal-programs,no
+GA,1304470,Schley County School District,boardpage,https://simbli.eboardsolutions.com/index.aspx?s=4141,yes
+GA,1304470,Schley County School District,funding,https://www.schleyk12.org/page/federal-programs,no
 GA,1305730,Wilcox County School District,boardpage,https://simbli.eboardsolutions.com/index.aspx?s=4178,yes
 GA,1305730,Wilcox County School District,funding,https://www.wilcox.k12.ga.us/departments/federal-programs,no
 GA,1303450,Macon County School District,boardpage,https://simbli.eboardsolutions.com/Index.aspx?S=4108,yes
@@ -1802,8 +1802,8 @@ IL,1710440,Clinton Community Unit School District 15,boardpage,https://www.clint
 IL,1710440,Clinton Community Unit School District 15,funding,https://www.clintonschools.org/page/esser,no
 IL,1736300,Elementary School District 159,boardpage,https://www.dist159.com/apps/pages/index.jsp?uREC_ID=907071&type=d&pREC_ID=2642478,no
 IL,1734020,Riverside Brookfield Township School District 208,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=100110&ptid=o21emCJslsh7Qzt3mG5tCIsjg==,yes
-IL,1736450,Skokie School District 68,boardpage,https://www.skokie.org/1069/Agendas-Minutes-Videos,no
 IL,1726550,Monticello Community Unit School District 25,boarddocs,https://go.boarddocs.com/ny/Monticello/Board.nsf/vpublic?open,no
+IL,1736450,Skokie School District 68,boardpage,https://www.skokie.org/1069/Agendas-Minutes-Videos,no
 IL,1719200,Hillsboro Community Unit School District 3,boardpage,https://www.hillsboroschools.org/page/school-board,no
 IL,1727540,Mundelein Elementary School District 75,boardpage,https://www.mundeleinschools.org/,no
 IL,1703480,Alsip-Hazelgreen-Oaklawn School District 126,boardpage,https://www.dist126.org/board-of-education,no
@@ -1856,9 +1856,9 @@ IL,1711010,Country Club Hills School District 160,boardpage,https://countryclubh
 IL,1704620,Auburn Community Unit School District 10,boardpage,https://www.auburnschools.org/board-of-education,no
 IL,1704620,Auburn Community Unit School District 10,funding,https://www.auburnschools.org/student-servicesfederal-programsesl,no
 IL,1720550,Johnston City Community Unit School District 1,funding,https://www.johnstonschools.org/title-1-programs,no
+IL,1738760,Teutopolis Community Unit School District 50,boardpage,https://teutopolis.com/village-government/board-agenda-and-minutes/,no
 IL,1716950,Brookwood School District 167,boardpage,https://www.brookwood167.org/school-board-2/,no
 IL,1716950,Brookwood School District 167,funding,https://www.brookwood167.org/title-i-funding/,no
-IL,1738760,Teutopolis Community Unit School District 50,boardpage,https://teutopolis.com/village-government/board-agenda-and-minutes/,no
 IL,1726610,Morris School District 54,boardpage,https://www.morrisschools.net/school-board,no
 IL,1726610,Morris School District 54,funding,https://www.morrisschools.net/federal-programs,no
 IL,1732670,Princeton Elementary School District 115,boardpage,https://www.princetonk12.org/board,no
@@ -1868,17 +1868,17 @@ IL,1700077,Marengo-Union Elementary Consolidated District 165,boardpage,https://
 IL,1700077,Marengo-Union Elementary Consolidated District 165,funding,https://grant.marengo165.org,no
 IL,1722150,Lawrence County Community Unit District 20,boardpage,https://www.cusd20.com/page/board-of-education,no
 IL,1704470,Athens Community Unit School District 213,boardpage,https://www.athensk12.org/district/board-of-education/,no
-IL,1739090,Cumberland Community Unit School District 77,boardpage,https://www.cumberland.k12.il.us/page/board-agendas-and-minutes,no
 IL,1743380,Worth School District 127,boardpage,https://www.worthschools.org/board-of-education,no
+IL,1739090,Cumberland Community Unit School District 77,boardpage,https://www.cumberland.k12.il.us/page/board-agendas-and-minutes,no
 IL,1708370,Carbondale Community High School District 165,boardpage,https://www.cchs165.jacksn.k12.il.us/board-of-education,no
 IL,1708370,Carbondale Community High School District 165,funding,https://www.cchs165.jacksn.k12.il.us/academics/student-services/phen-grant,no
 IL,1719110,Lagrange Highlands School District 106,boardpage,https://www.district106.net/cdn-cgi/l/email-protection,no
 IL,1721390,Knoxville Community Unit School District 202,funding,https://www.visitknoxville.com/restaurants/desserts-ice-cream/,no
 IL,1726640,Morris Community High School District 101,boardpage,https://www.morrisschools.net/school-board,no
 IL,1726640,Morris Community High School District 101,funding,https://www.morrisschools.net/federal-programs,no
+IL,1729130,Oak Grove School District 68,boarddocs,https://go.boarddocs.com/ca/ogsd/Board.nsf/vpublic?open,no
 IL,1714580,Evergreen Park Community High School District 231,boardpage,https://www.evergreenpark.org/about-us/board-of-education,no
 IL,1714580,Evergreen Park Community High School District 231,funding,https://www.evergreenpark.org/staff/foundation-mini-grant-application,no
-IL,1729130,Oak Grove School District 68,boarddocs,https://go.boarddocs.com/ca/ogsd/Board.nsf/vpublic?open,no
 IL,1735160,Salem School District 111,boardpage,https://www.salemschools.org/board-of-education,no
 IL,1712720,Dupo Community Unit School District 196,boardpage,https://www.dupo196.org/page/school-board-information,no
 IL,1736600,County Of Winnebago Sd 320,boardpage,https://www.winnebagoschools.org/district/school-board/board-members,no
@@ -1888,7 +1888,7 @@ IL,1720180,Iroquois West Community Unit School District 10,funding,https://iroqu
 IL,1720170,Iroquois County Community Unit School District 9,funding,https://iroquois.org/grant-led-initiatives/,no
 IL,1710800,Oakwood Community Unit School District 76,boarddocs,https://go.boarddocs.com/oh/oakwood/Board.nsf/Public,no
 IL,1734350,Rock Falls Elementary School District 13,boardpage,https://www.rfschools.com/en-US/board-of-education-af2dc6c7,no
-IL,1716560,Germantown Hills School District 69,boardpage,https://germantownhillsillinois.org/event/village-board-meeting-6/,no
+IL,1716560,Germantown Hills School District 69,boardpage,https://germantownhillsillinois.org/event/village-board-meeting-7/,no
 IL,1716050,Galena Unit School District 120,boardpage,https://www.usd499.org/vnews/display.v/SEC/District%20Office%7CBoard%20of%20Education,no
 IL,1706390,Bismarck-Henning Consolidated Unit School District,boardpage,https://www.bismarckschools.org/school-board/about-school-board,no
 IL,1706390,Bismarck-Henning Consolidated Unit School District,funding,https://www.bismarckschools.org/families/learner-programs/title-i,no
@@ -2122,6 +2122,7 @@ KS,2004980,Coffeyville Unified School District 445,boardpage,https://www.cvilles
 KS,2006330,Fort Leavenworth Unified School District 207,boarddocs,https://go.boarddocs.com/ks/usd207/Board.nsf/goto?open&id=8X2M44590175,no
 KS,2006090,Eudora Unified School District 491,boarddocs,http://www.boarddocs.com/ks/usd491/Board.nsf/goto?open&id=8EESVX733455,no
 KS,2006090,Eudora Unified School District 491,funding,https://www.eudoraschools.org/about/departments/school-improvement,no
+KS,2005790,Elkhart Unified School District 218,funding,https://www.elkhart.org/minority-owned-business-chamber-membership-grant/,no
 KS,2003300,Labette County Unified School District 506,boardpage,https://www.usd506.org/district-54/board-of-education,no
 KS,2003180,Abilene Unified School District 435,boardpage,https://www.abileneschools.org/o/aps/page/board-of-education,no
 KS,2003720,Baldwin City Unified School District 348,boarddocs,https://go.boarddocs.com/ny/baldwinschools/Board.nsf/vpublic?open,no
@@ -2415,6 +2416,7 @@ MA,2502580,Berlin-Boylston School District,funding,https://ourschools.bbsd.com/s
 MA,2501890,Amherst School District,boardpage,https://www.amherstschools.org/get-to-know-acsd/board-of-education,no
 MA,2509150,Old Rochester School District,funding,https://www.oldrochester.org/district/news/post-details/~board/cs-board/post/school-improvement-plan-20262028-mattapoisett-schools,no
 MA,2506900,Lincoln School District,boardpage,https://www.lincolnschools.org/page/board-minutes-agendas,no
+MA,2508640,Norfolk School District,funding,https://www.pilotonline.com/2026/12/02/spanberger-virginia-flood-grants-loans/,no
 MA,2501780,Hoosac Valley School District,funding,https://www.hoosacvalley.org/about-us/esser-iii-funds,no
 MA,2512390,West Boylston School District,boarddocs,https://go.boarddocs.com/ny/wbschools/Board.nsf/Public,no
 MA,2512390,West Boylston School District,funding,https://www.wbschools.org/grants-2021-23,no
@@ -2540,9 +2542,9 @@ MI,2606090,Bloomfield Hills School District,funding,https://www.bloomfield.org/c
 MI,2632310,Southfield Public School District,boardpage,https://www.southfieldk12.org/district/board-of-education,no
 MI,2632310,Southfield Public School District,funding,https://www.southfieldk12.org/district/arp-esser-iii-plan-of-use,no
 MI,2618480,Holt Public Schools,boarddocs,https://go.boarddocs.com/mi/holtp/Board.nsf/goto?open&id=CCBHTZ4A1D20,no
+MI,2630300,Royal Oak City School District,boardpage,https://www.royaloakschools.org/district/board_of_education,no
 MI,2635820,West Bloomfield School District,boarddocs,https://go.boarddocs.com/mi/wbsd/Board.nsf/Public,no
 MI,2635820,West Bloomfield School District,funding,https://www.wbsd.org/parents/title-i,no
-MI,2630300,Royal Oak City School District,boardpage,https://www.royaloakschools.org/district/board_of_education,no
 MI,2621600,Lincoln Park Public Schools,boardpage,https://www.lincolnparkpublicschools.com/apps/pages/index.jsp?uREC_ID=445831&type=d&pREC_ID=961355,no
 MI,2614820,Fraser Public Schools,boardpage,https://www.fraser.k12.mi.us/board-of-education,no
 MI,2614820,Fraser Public Schools,funding,https://www.fraser.k12.mi.us/our-district/fraser-educational-foundation/grant-information,no
@@ -2649,9 +2651,9 @@ MI,2629760,River Rouge School District,funding,https://riverrougeschools.org/sch
 MI,2632370,Sparta Area Schools,boardpage,https://www.spartaschools.org/about/departments/boardofeducation/,no
 MI,2632370,Sparta Area Schools,funding,https://www.spartaschools.org/about/sef/grants/,no
 MI,2625680,North Branch Area Schools,boardpage,https://www.nbbroncos.net/board-of-education,no
+MI,2605780,Big Rapids Public Schools,boardpage,https://www.brps.org/page/board-of-education,no
 MI,2627060,Otsego Public Schools,boardpage,https://www.otsegops.org/aboutops/board-of-education,no
 MI,2627060,Otsego Public Schools,funding,https://www.otsegops.org/departments/curriculum/title1,no
-MI,2605780,Big Rapids Public Schools,boardpage,https://www.brps.org/page/board-of-education,no
 MI,2632550,Spring Lake Public Schools,boardpage,https://www.springlakeschools.org/our-district/school-board,no
 MI,2633840,Three Rivers Community Schools,boardpage,https://www.trschools.org/our-district/board-of-education/,no
 MI,2608940,Chelsea School District,boardpage,https://www.chelseaschools.org/about-us/board-of-education,no
@@ -2710,9 +2712,9 @@ MI,2625020,Negaunee Public Schools,boardpage,https://www.negauneeschools.org/boa
 MI,2625320,Newaygo Public School District,funding,https://www.newaygo.net/support-services/federal-programs/,no
 MI,2632940,Standish-Sterling Community School District,boardpage,https://www.standish-sterling.org/o/sscs/page/school-board-policies,no
 MI,2613530,Essexville-Hampton Public Schools,boardpage,https://www.e-hps.net/page/board-of-education,no
+MI,2608040,Caro Community Schools,boardpage,https://www.carok12.org/our-district/board-of-education/,no
 MI,2632220,South Lake Schools,boardpage,https://www.solake.org/apps/pages/index.jsp?uREC_ID=769346&type=d&pREC_ID=video,no
 MI,2632220,South Lake Schools,funding,https://www.solake.org/apps/pages/index.jsp?uREC_ID=769279&type=d&pREC_ID=1171279,no
-MI,2608040,Caro Community Schools,boardpage,https://www.carok12.org/our-district/board-of-education/,no
 MI,2620380,Kingsley Area Schools,boardpage,https://www.kingsleyschools.org/board-of-education,no
 MI,2611640,Westwood Community Schools,boardpage,https://www.westwoodschools.net/apps/pages/index.jsp?uREC_ID=1460393&type=d&pREC_ID=1616768,no
 MI,2615970,Gladstone Area Schools,boardpage,https://www.gladstoneschools.com/district/board_of_education,no
@@ -2798,9 +2800,9 @@ MI,2634410,Union City Community Schools,boardpage,https://www.unioncityschools.o
 MI,2622290,Madison Public Schools,boardpage,https://www.madisondistrict.org/board-of-education/,no
 MI,2622620,Maple Valley Schools,boardpage,https://mvs.k12.mi.us/district/school-board/,no
 MI,2618540,Homer Community Schools,boardpage,https://www.homerschools.net/district1/board-of-education,no
+MI,2634710,Vassar Public Schools,boardpage,https://www.vassar.k12.mi.us/page/school-board,no
 MI,2613560,Evart Public Schools,boardpage,https://evartps.org/our-district/school-board/,no
 MI,2613560,Evart Public Schools,funding,https://evartps.org/our-district/eps-r2s/,no
-MI,2634710,Vassar Public Schools,boardpage,https://www.vassar.k12.mi.us/page/school-board,no
 MI,2625290,New Lothrop Area Public School,boardpage,https://www.newlothrop.k12.mi.us/our-district/board-of-education-clone,no
 MI,2608430,Cassopolis Public Schools,boardpage,https://www.cassopolisrangers.org/apps/pages/index.jsp?uREC_ID=4464675&type=d&pREC_ID=2737053,no
 MI,2622350,Mancelona Public Schools,boardpage,https://www.mancelonaschools.org/our-district/board-of-education/,no
@@ -3624,11 +3626,11 @@ NJ,3410950,Mount Laurel Township School District,boarddocs,https://www.boarddocs
 NJ,3413530,Rahway City School District,boarddocs,https://go.boarddocs.com/nj/rahway/Board.nsf/vpublic?open,no
 NJ,3413530,Rahway City School District,funding,https://www.rahway.net/departments/curriculum-instruction/title-i-program-information,no
 NJ,3411880,Nutley Town School District,boardpage,https://www.nutleyschools.org/,no
-NJ,3415900,Summit City School District,boardpage,https://www.summit.k12.nj.us/board-of-education,no
 NJ,3409750,Matawan-Aberdeen Regional School District,boardpage,https://www.marsd.org/page/board-of-education,no
+NJ,3415900,Summit City School District,boardpage,https://www.summit.k12.nj.us/board-of-education,no
 NJ,3402820,Carteret Borough School District,boardpage,https://www.carteretschools.org/about-us/board-of-ed/board-meeting-schedule,no
 NJ,3402820,Carteret Borough School District,funding,https://www.carteretschools.org/departments/curriculum-instruction/esser,no
-NJ,3410710,Moorestown Township School District,boardpage,https://www.moorestown.nj.us/Calendar.aspx?EID=2698,no
+NJ,3410710,Moorestown Township School District,boardpage,https://moorestowntwpnj.portal.civicclerk.com/event/1327/files/agenda/3936,yes
 NJ,3410710,Moorestown Township School District,funding,https://www.moorestown.nj.us/CivicAlerts.aspx?AID=1046,no
 NJ,3413200,Pleasantville City School District,boarddocs,https://go.boarddocs.com/ny/pvufsd/Board.nsf/Public,no
 NJ,3408100,Lacey Township School District,boardpage,https://www.laceyschools.org/board-of-education,no
@@ -4165,7 +4167,7 @@ NY,3612870,Greenville Central School District,boardpage,https://greenville.org/l
 NY,3602370,Addison Central School District,boardpage,https://www.addisonschools.org/board-of-ed/,no
 NY,3604410,Bellmore Union Free School District,boardpage,https://www.bellmoreschools.org/page/board-of-education,no
 NY,3600023,Sullivan West Central School District,boardpage,https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=170010,yes
-NY,3617460,Little Falls City School District,boardpage,https://www.lfschools.org/board-education-notices/,no
+NY,3617460,Little Falls City School District,boardpage,https://www.lfschools.org/boe/agenda.php,no
 NY,3617460,Little Falls City School District,funding,https://www.lfschools.org/interior.php?Federal-Programs-and-Grants-112,no
 NY,3625740,Saranac Lake Central School District,boardpage,https://www.slcs.org/departments/board-of-education,no
 NY,3626850,Sidney Central School District,boardpage,https://www.sidneycsd.org/o/scsd/page/boe,no
@@ -4205,11 +4207,12 @@ NY,3608340,Pembroke Central School District,funding,https://www.pembrokek12.org/
 NY,3629820,Walton Central School District,boardpage,https://simbli.eboardsolutions.com/walton,yes
 NY,3629820,Walton Central School District,funding,https://www.walton.k12.ga.us/our-district/school-improvement,no
 NY,3611940,Geneseo Central School District,boarddocs,https://go.boarddocs.com/ny/geneseocsd/Board.nsf/Public,no
-NY,3611400,Frankfort-Schuyler Central School District,boarddocs,https://go.boarddocs.com/in/csf/Board.nsf/Public,no
-NY,3611400,Frankfort-Schuyler Central School District,funding,https://www.frankfortschools.org/apps/pages/index.jsp?uREC_ID=961744&type=d&pREC_ID=1201121,no
 NY,3623040,Pine Plains Central School District,boarddocs,https://go.boarddocs.com/ny/ppcsd/Board.nsf/vpublic?open,no
 NY,3623040,Pine Plains Central School District,funding,https://www.ppcsd.org/district1/departments/curriculum-and-instruction/title-i,no
+NY,3611400,Frankfort-Schuyler Central School District,boarddocs,https://go.boarddocs.com/in/csf/Board.nsf/Public,no
+NY,3611400,Frankfort-Schuyler Central School District,funding,https://www.frankfortschools.org/apps/pages/index.jsp?uREC_ID=961744&type=d&pREC_ID=1201121,no
 NY,3629940,Warsaw Central School District,boardpage,https://www.warsawschools.org/school-board,no
+NY,3629940,Warsaw Central School District,funding,https://www.warsawschools.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=98302445,no
 NY,3621260,Northern Adirondack Central School District,boarddocs,https://go.boarddocs.com/ny/nacs1/Board.nsf/,no
 NY,3626100,Schoharie Central School District,boarddocs,https://go.boarddocs.com/ny/schoharie/Board.nsf/vpublic?open,no
 NY,3600001,Dolgeville Central School District,boardpage,https://www.dolgeville.org/page/board-of-education,no
@@ -4354,8 +4357,8 @@ OH,3904419,Lakewood City School District,boardpage,https://granicus.com/solution
 OH,3904992,Perry Local School District,boarddocs,https://go.boarddocs.com/oh/perrysoh/Board.nsf/Public?open&id=featured,no
 OH,3904437,Mayfield City School District,boarddocs,https://go.boarddocs.com/oh/mayoh/Board.nsf/Public?open&id=policies,no
 OH,3910014,Riverside Local School District,boarddocs,http://www.boarddocs.com/oh/rlsd/Board.nsf/Public,no
-OH,3904427,Loveland City School District,boardpage,https://www.lovelandschools.org/administration/board-of-education,no
 OH,3904396,Fairborn City School District,boarddocs,https://www.boarddocs.com/oh/fcs/Board.nsf/Private?open&login,no
+OH,3904427,Loveland City School District,boardpage,https://www.lovelandschools.org/administration/board-of-education,no
 OH,3904820,Anthony Wayne Local School District,boarddocs,https://go.boarddocs.com/oh/awls/Board.nsf/Public,no
 OH,3904829,Austintown Local School District,boarddocs,https://go.boarddocs.com/oh/austin/Board.nsf/goto?open&id=C55JVW4B47C4,no
 OH,3904492,Troy City School District,boardpage,https://www.troy.k12.oh.us/board,no
@@ -4458,8 +4461,8 @@ OH,3910018,Warren Local School District,funding,https://www.warrenlocal.org/apps
 OH,3904983,Canton Local School District,boardpage,https://www.cantonlocal.org/boardofeducation,no
 OH,3904983,Canton Local School District,funding,https://www.cantonlocal.org/titleone,no
 OH,3904468,Ravenna City School District,boardpage,https://www.ravennaschools.us/about-us/board-of-education/,no
-OH,3904923,Streetsboro City School District,boarddocs,https://www.boarddocs.com/oh/streetsboro/Board.nsf/,no
 OH,3904780,Indian Creek Local School District,boardpage,https://www.iclsd.org/68143_1,no
+OH,3904923,Streetsboro City School District,boarddocs,https://www.boarddocs.com/oh/streetsboro/Board.nsf/,no
 OH,3904403,Gallipolis City School District,boardpage,https://www.gallipoliscityschools.k12.oh.us/board-of-education,no
 OH,3904403,Gallipolis City School District,funding,https://www.gallipoliscityschools.k12.oh.us/departments/title-1-federal-funds,no
 OH,3904997,Woodridge Local School District,boarddocs,https://go.boarddocs.com/oh/woodridge/Board.nsf/public,no
@@ -4508,11 +4511,11 @@ OH,3904642,Beaver Local School District,funding,https://www.beaver.k12.oh.us/qui
 OH,3904815,Firelands Local School District,boarddocs,http://go.boarddocs.com/oh/fls/Board.nsf/Public?open&id=policies,no
 OH,3905072,Otsego Local School District,boarddocs,https://go.boarddocs.com/oh/olsd/Board.nsf/Public?open&id=policies,no
 OH,3904457,Norwood City School District,boarddocs,https://go.boarddocs.com/oh/nwcs/Board.nsf/Public,no
+OH,3904626,Northwestern Local School District,boardpage,https://www.tecumseh.k12.oh.us/board-of-education,no
 OH,3904852,Meigs Local School District,boardpage,https://www.meigslocal.org/district-1-clone/board-of-education,no
 OH,3904852,Meigs Local School District,funding,https://www.meigslocal.org/district-1-clone/departments/curriculum-and-federal-programs,no
 OH,3904877,Morgan Local School District,boarddocs,https://go.boarddocs.com/oh/morganlocal/Board.nsf/vpublic?open,no
 OH,3904877,Morgan Local School District,funding,https://www.morganschools.org/district-news/~board/morgan-local-school-district-news/post/title-i-parent-survey,no
-OH,3904626,Northwestern Local School District,boardpage,https://www.tecumseh.k12.oh.us/board-of-education,no
 OH,3904587,Jefferson Area Local School District,boardpage,https://www.jalsd.org/boardofeducation,no
 OH,3904587,Jefferson Area Local School District,funding,https://www.jalsd.org/schoolimprovement,no
 OH,3904807,Benjamin Logan Local School District,boarddocs,https://go.boarddocs.com/oh/benj/Board.nsf/Public,no
@@ -4550,15 +4553,15 @@ OH,3904531,Coldwater Exempted Village School District,boardpage,https://www.cold
 OH,3904390,East Cleveland City School District,boarddocs,https://go.boarddocs.com/oh/cleveland/Board.nsf/Public,no
 OH,3904390,East Cleveland City School District,funding,https://eastclevelandschools.org/families/title-i-parents-right-to-know/,no
 OH,3904631,Bethel-Tate Local School District,boardpage,https://www.betheltate.org/o/btls/page/board-of-education,no
-OH,3904716,Berkshire Local School District,boarddocs,https://www.boarddocs.com/oh/berklsd/Board.nsf/Public?open&id=policies,no
-OH,3904716,Berkshire Local School District,funding,https://www.berkshireschools.org/district-resources/title-i,no
 OH,3904520,Barnesville Exempted Village School District,boardpage,https://www.barnesville.k12.oh.us/293852_2,no
 OH,3904520,Barnesville Exempted Village School District,funding,https://www.barnesville.k12.oh.us/335967_2,no
+OH,3904716,Berkshire Local School District,boarddocs,https://www.boarddocs.com/oh/berklsd/Board.nsf/Public?open&id=policies,no
+OH,3904716,Berkshire Local School District,funding,https://www.berkshireschools.org/district-resources/title-i,no
 OH,3904632,Clermont Northeastern Local School District,boardpage,https://www.cneschools.org/page/board-of-education,no
 OH,3904632,Clermont Northeastern Local School District,funding,https://www.cneschools.org/page/title-i,no
 OH,3904892,Benton-Carroll-Salem Local School District,boardpage,https://www.google.com/url?q=https%3A%2F%2Fsimbli.eboardsolutions.com%2FPolicy%2FPolicyListing.aspx%3FS%3D36032134&sa=D&sntz=1&usg=AOvVaw1ZijfELQpMLrd8p5iXRj4r,yes
-OH,3904918,Crestwood Local School District,boarddocs,https://go.boarddocs.com/oh/cwlsdoh/Board.nsf/goto?open&id=AW6JW94C4C9F,no
 OH,3904795,South Point Local School District,boardpage,https://www.southpoint.k12.oh.us/public-information/board-of-education,no
+OH,3904918,Crestwood Local School District,boarddocs,https://go.boarddocs.com/oh/cwlsdoh/Board.nsf/goto?open&id=AW6JW94C4C9F,no
 OH,3904557,Paulding Exempted Village School District,boardpage,https://www.pauldingschools.org/about-us/board-of-education,no
 OH,3904557,Paulding Exempted Village School District,funding,https://www.pauldingschools.org/parent-links/title-1-2026-2027-documents,no
 OH,3904508,Wickliffe City School District,boarddocs,https://go.boarddocs.com/oh/wick/Board.nsf/Public,no
@@ -4593,12 +4596,12 @@ OH,3904787,Kirtland Local School District,funding,https://www.kirtlandschools.or
 OH,3904385,Deer Park Community City School District,boardpage,https://boe.deerparkcityschools.org,no
 OH,3904385,Deer Park Community City School District,funding,https://www.deerparkcityschools.org/about/district-finances/grant-programs,no
 OH,3904827,Madison-Plains Local School District,boarddocs,https://go.boarddocs.com/oh/mplsd/Board.nsf/Public,no
-OH,3904535,Crooksville Exempted Village School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032147,yes
 OH,3905055,Green Local School District,boarddocs,https://go.boarddocs.com/oh/greensumoh/Board.nsf/Public,no
+OH,3904535,Crooksville Exempted Village School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032147,yes
 OH,3904821,Ottawa Hills Local School District,boarddocs,https://go.boarddocs.com/oh/ohschools/Board.nsf/Public,no
+OH,3905032,Fairbanks Local School District,boardpage,https://www.flsd.org/board-of-education,no
 OH,3904763,Lynchburg-Clay Local School District,boardpage,https://www.lclsd.org/departments/board-of-education,no
 OH,3904763,Lynchburg-Clay Local School District,funding,https://www.lclsd.org/parents-and-students/federal-programs,no
-OH,3905032,Fairbanks Local School District,boardpage,https://www.flsd.org/board-of-education,no
 OH,3906968,East Guernsey Local School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032075,yes
 OH,3904575,Allen East Local School District,boardpage,https://www.alleneastschools.org/district/board,no
 OH,3904575,Allen East Local School District,funding,https://www.alleneastschools.org/administration/titlei,no
@@ -5171,10 +5174,10 @@ PA,4226550,Wilson Area School District,boardpage,https://www.wilsonareasd.org/sc
 PA,4226550,Wilson Area School District,funding,https://www.wilsonareasd.org/our-district/departments/federal-programs,no
 PA,4217640,Northern Lebanon School District,boardpage,https://www.norleb.org/school-board/board-of-directors,no
 PA,4217640,Northern Lebanon School District,funding,https://www.norleb.org/our-district/business-offices/esser-funding,no
-PA,4223850,Tunkhannock Area School District,boarddocs,https://go.boarddocs.com/pa/tunk/Board.nsf/Public,no
-PA,4223850,Tunkhannock Area School District,funding,https://www.tasd.net/information/title-i-federal-program,no
 PA,4211340,Hamburg Area School District,boardpage,https://www.hasdhawks.org/documents/school-board/board-agendas/16163438,no
 PA,4211340,Hamburg Area School District,funding,https://www.hasdhawks.org/documents/district-information/general-information/arp-esser-grant-content-reports/803973,no
+PA,4223850,Tunkhannock Area School District,boarddocs,https://go.boarddocs.com/pa/tunk/Board.nsf/Public,no
+PA,4223850,Tunkhannock Area School District,funding,https://www.tasd.net/information/title-i-federal-program,no
 PA,4211420,Hanover Area School District,boardpage,https://www.hanoverarea.org/o/has/page/members,no
 PA,4223220,Tamaqua Area School District,boardpage,https://www.tamaqua.k12.pa.us/district-administration/board-of-education,no
 PA,4223220,Tamaqua Area School District,funding,https://www.tamaqua.k12.pa.us/special-programs/title-i,no
@@ -5250,12 +5253,12 @@ PA,4226010,Mifflinburg Area School District,funding,https://www.mifflinburg.org/
 PA,4218360,Palmerton Area School District,boardpage,https://www.palmerton.org/board-of-education,no
 PA,4224300,Upper Adams School District,boardpage,https://www.upperadams.org/about-us/school-board,no
 PA,4224300,Upper Adams School District,funding,https://www.upperadams.org/departments/business-finance-office/esser-funding,no
+PA,4213020,Lake-Lehman School District,boardpage,https://www.llsd.org/governing-board,no
 PA,4217670,Northern Lehigh School District,boarddocs,https://go.boarddocs.com/pa/nleh/Board.nsf/goto?open&id=AYBMBF56035E,no
 PA,4217670,Northern Lehigh School District,funding,https://www.nlsd.org/district-office-c6/administration/assistant-superintendent/grant-awards,no
-PA,4213020,Lake-Lehman School District,boardpage,https://www.llsd.org/governing-board,no
+PA,4214310,Loyalsock Township School District,boardpage,https://www.ltsd.k12.pa.us/school-board/,no
 PA,4223250,Riverside School District,boardpage,https://www.riversidesd.com/board-of-education,no
 PA,4223250,Riverside School District,funding,https://www.riversidesd.com/departments/federal-programs,no
-PA,4214310,Loyalsock Township School District,boardpage,https://www.ltsd.k12.pa.us/school-board/,no
 PA,4215990,Mount Carmel Area School District,boarddocs,http://www.boarddocs.com/pa/mcar/Board.nsf/Public?open&id=policies,no
 PA,4214880,Mcguffey School District,boardpage,https://www.mcguffey.k12.pa.us/SchoolBoard.aspx,no
 PA,4219140,Pine Grove Area School District,boardpage,https://www.pgasd.com/school-board,no
@@ -5290,9 +5293,9 @@ PA,4208060,East Allegheny School District,boardpage,https://www.eawildcats.net/o
 PA,4208060,East Allegheny School District,funding,https://www.eawildcats.net/our-district/federal-programs,no
 PA,4213710,Ligonier Valley School District,boardpage,https://www.lvsd.k12.pa.us/apps/pages/index.jsp?uREC_ID=3762817&type=d,no
 PA,4213710,Ligonier Valley School District,funding,https://www.lvsd.k12.pa.us/apps/pages/index.jsp?uREC_ID=2771134&type=d,no
+PA,4213050,Lakeland School District,boardpage,https://www.lakelandsd.org/apps/pages/index.jsp?uREC_ID=434125&type=d&pREC_ID=2118147,no
 PA,4222800,Steelton-Highspire School District,boarddocs,https://go.boarddocs.com/pa/stlh/Board.nsf/Public,no
 PA,4222800,Steelton-Highspire School District,funding,https://www.shsd.k12.pa.us/district0/curriculum/school-improvementcomprehensive-plans,no
-PA,4213050,Lakeland School District,boardpage,https://www.lakelandsd.org/apps/pages/index.jsp?uREC_ID=434125&type=d&pREC_ID=2118147,no
 PA,4212930,Kutztown Area School District,boarddocs,https://go.boarddocs.com/pa/kutz/Board.nsf/goto?open&id=BHLH9447579D,no
 PA,4212930,Kutztown Area School District,funding,https://www.kasd.org/academics/arp-esser-applications,no
 PA,4218810,Penns Valley Area School District,boardpage,https://pennsvalley.org/board-agendas,no
@@ -5345,9 +5348,9 @@ PA,4216890,Newport School District,funding,https://www.newportsd.org/apps/pages/
 PA,4213380,Laurel School District,funding,https://www.laurelspartans.com/title-i,no
 PA,4224090,Union City Area School District,funding,https://saafdn.org/grants/,no
 PA,4226400,Williams Valley School District,boardpage,https://www.wvschools.net/apps/pages/index.jsp?uREC_ID=2218136&type=d,no
-PA,4205070,Carmichaels Area School District,boarddocs,https://go.boarddocs.com/pa/carm/Board.nsf/Public,no
 PA,4209540,Fairfield Area School District,boardpage,https://www.fairfieldpaschools.org/agendas-minutes,no
 PA,4209540,Fairfield Area School District,funding,https://www.fairfieldpaschools.org/federal-programs,no
+PA,4205070,Carmichaels Area School District,boarddocs,https://go.boarddocs.com/pa/carm/Board.nsf/Public,no
 PA,4220220,Reynolds School District,boardpage,https://www.reynolds.k12.pa.us/schoolboard,no
 PA,4220430,Riverview School District,boardpage,https://www.rsd.k12.pa.us/SchoolBoard.aspx,no
 PA,4220430,Riverview School District,funding,https://www.rsd.k12.pa.us/title1rev.aspx,no
@@ -5956,9 +5959,9 @@ TX,4824630,Jasper Independent School District,funding,https://www.jasperisd.net/
 TX,4820190,Fort Stockton Independent School District,boardpage,https://www.fsisd.net/about-fsisd/school-board,no
 TX,4820190,Fort Stockton Independent School District,funding,https://www.fsisd.net/departments/curriculum-and-instruction/effective-school-framework-grant,no
 TX,4819080,Farmersville Independent School District,boardpage,https://www.farmersvilleisd.net/apps/pages/index.jsp?uREC_ID=445879&type=d&pREC_ID=961454,no
-TX,4841190,Spring Hill Independent School District,boardpage,https://www.shisd.net/apps/pages/index.jsp?uREC_ID=1647921&type=d&pREC_ID=1791009,no
 TX,4840350,Sinton Independent School District,boardpage,https://www.sintonisd.net/board,no
 TX,4840350,Sinton Independent School District,funding,https://www.sintonisd.net/title-1,no
+TX,4841190,Spring Hill Independent School District,boardpage,https://www.shisd.net/apps/pages/index.jsp?uREC_ID=1647921&type=d&pREC_ID=1791009,no
 TX,4822320,Hamshire-Fannett Independent School District,boardpage,https://www.hfisd.net/leadership/homepage,no
 TX,4836540,Raymondville Independent School District,boardpage,https://www.raymondvilleisd.org/district-42/board-of-trustees,no
 TX,4836540,Raymondville Independent School District,funding,https://www.raymondvilleisd.org/district-42/esser,no
@@ -5966,10 +5969,10 @@ TX,4827390,Liberty-Eylau Independent School District,boardpage,https://www.leisd
 TX,4827390,Liberty-Eylau Independent School District,funding,https://www.leisd.net/state-and-federal-programs,no
 TX,4842030,Sweetwater Independent School District,boardpage,https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=36030221&revid=PDHCW7WEYCf1D7Z74OhCEQ==&ptid=amIgTZiB9plushNjl6WXhfiOQ==&secid=9slshUHzTHxaaYMVf6zKpJz3Q==&PG=6&IRP=0,yes
 TX,4827810,Llano Independent School District,boardpage,https://www.llanoisd.org/apps/pages/index.jsp?uREC_ID=89283&type=d&pREC_ID=183321,no
-TX,4835250,Point Isabel Independent School District,boarddocs,https://go.boarddocs.com/wi/wisp/Board.nsf/Public,no
-TX,4835250,Point Isabel Independent School District,funding,https://www.pointschools.net/departments/educational-services/education-enrichment-fund/grant-application-timeline,no
 TX,4820640,Giddings Independent School District,boardpage,https://www.giddings.txed.net/page/board-members,no
 TX,4820640,Giddings Independent School District,funding,https://www.giddings.txed.net/o/giddings-isd/page/federal-programs,no
+TX,4835250,Point Isabel Independent School District,boarddocs,https://go.boarddocs.com/wi/wisp/Board.nsf/Public,no
+TX,4835250,Point Isabel Independent School District,funding,https://www.pointschools.net/departments/educational-services/education-enrichment-fund/grant-application-timeline,no
 TX,4812990,Carrizo Springs Consolidated Independent School District,boardpage,https://www.cscisd.net/321124_2,no
 TX,4812990,Carrizo Springs Consolidated Independent School District,funding,https://www.cscisd.net/201011_3,no
 TX,4841970,Sweeny Independent School District,boardpage,https://www.sweenyisd.org/school-board,no
@@ -6022,10 +6025,10 @@ TX,4836450,Randolph Field Independent School District,boardpage,https://www.rfis
 TX,4836450,Randolph Field Independent School District,funding,https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4367056&type=d,no
 TX,4835910,Progreso Independent School District,boardpage,https://www.progresoedu.net/school-board,no
 TX,4835910,Progreso Independent School District,funding,https://www.progresoedu.net/esser-iii,no
-TX,4845480,White Oak Independent School District,boardpage,https://www.woisd.net/4801_1,no
-TX,4845480,White Oak Independent School District,funding,https://www.woisd.net/17749_2,no
 TX,4814450,Clyde Consolidated Independent School District,boardpage,https://www.clydeisd.org/upload/page/0044/docs/26-27/SB%20SignUp%20Sheet%20NEW.docx.pdf,no
 TX,4814450,Clyde Consolidated Independent School District,funding,https://www.clydeisd.org/upload/template/0001/Faculty_Grant_Program_2024.pdf,no
+TX,4845480,White Oak Independent School District,boardpage,https://www.woisd.net/4801_1,no
+TX,4845480,White Oak Independent School District,funding,https://www.woisd.net/17749_2,no
 TX,4843290,Westwood Independent School District,boardpage,https://www.westwoodisd.net/board-of-trustees,no
 TX,4843290,Westwood Independent School District,funding,https://www.westwoodisd.net/departments/federal-special-programs/federal-programs,no
 TX,4810260,Bishop Consolidated Independent School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36030543&ptid=amIgTZiB9plushNjl6WXhfiOQ==,yes
@@ -6036,10 +6039,10 @@ TX,4819740,Franklin Independent School District,boardpage,https://www.franklinis
 TX,4831890,Muleshoe Independent School District,boardpage,https://www.muleshoeisd.net/page/muleshoe-isd-board-of-trustees,no
 TX,4831890,Muleshoe Independent School District,funding,https://www.muleshoeisd.net/page/esser-iii,no
 TX,4822380,Hardin Independent School District,boardpage,https://www.hardinisd.net/35516_2,no
-TX,4844410,Wall Independent School District,boardpage,https://www.wallpublicschools.org/board-of-education,no
-TX,4844410,Wall Independent School District,funding,https://www.wallpublicschools.org/departments/curriculum-instruction/eseaessa-title-i,no
 TX,4821030,Goliad Independent School District,boardpage,https://www.goliadisd.org/282204_2,no
 TX,4821030,Goliad Independent School District,funding,https://www.goliadisd.org/federal-programs,no
+TX,4844410,Wall Independent School District,boardpage,https://www.wallpublicschools.org/board-of-education,no
+TX,4844410,Wall Independent School District,funding,https://www.wallpublicschools.org/departments/curriculum-instruction/eseaessa-title-i,no
 TX,4834020,Palacios Independent School District,boardpage,https://www.palaciosisd.org/info-a-z/health-services/school-health-advisory-council-shac/shac-agendas-minutes,no
 TX,4834020,Palacios Independent School District,funding,https://www.palaciosisd.org/info-a-z/state-federal-programs/state-federal-programs-home,no
 TX,4834260,Paradise Independent School District,boardpage,https://www.pisd.net/board,no
@@ -6126,10 +6129,10 @@ TX,4810350,Bland Independent School District,boardpage,https://www.blandcountyva
 TX,4821900,Groveton Independent School District,boardpage,https://www.grovetonisd.net/page/school-board,no
 TX,4827180,Leon Independent School District,boardpage,https://www.leonisd.net/apps/pages/index.jsp?uREC_ID=1173004&type=d&pREC_ID=staff,no
 TX,4827180,Leon Independent School District,funding,https://www.leonisd.net/apps/pages/index.jsp?uREC_ID=2180959&type=d,no
-TX,4832430,New Deal Independent School District,boardpage,https://www.ndisd.net/apps/pages/index.jsp?uREC_ID=1649833&type=d&pREC_ID=1769517,no
-TX,4832430,New Deal Independent School District,funding,https://www.ndisd.net/apps/pages/index.jsp?uREC_ID=1842937&type=d&pREC_ID=2237661,no
 TX,4835760,Premont Independent School District,boardpage,https://www.premontisd.net/school-board,no
 TX,4835760,Premont Independent School District,funding,https://www.premontisd.net/117693_2,no
+TX,4832430,New Deal Independent School District,boardpage,https://www.ndisd.net/apps/pages/index.jsp?uREC_ID=1649833&type=d&pREC_ID=1769517,no
+TX,4832430,New Deal Independent School District,funding,https://www.ndisd.net/apps/pages/index.jsp?uREC_ID=1842937&type=d&pREC_ID=2237661,no
 TX,4837900,Rosebud-Lott Independent School District,boardpage,https://www.rlisd.org/page/board-of-education,no
 TX,4816290,Danbury Independent School District,boardpage,https://www.danburyisd.org/apps/pages/index.jsp?uREC_ID=1587314&type=d,no
 TX,4816290,Danbury Independent School District,funding,https://www.danburyisd.org/apps/pages/index.jsp?uREC_ID=2177606&type=d,no
@@ -6329,8 +6332,7 @@ VA,5102160,Lancaster County Public Schools,funding,https://www.lancasterschools.
 VA,5102430,Mathews County Public Schools,boardpage,https://www.mathews.k12.va.us/en-US/pages/011ae9e4-fcc8-49eb-ab92-df03707096bc,no
 VA,5100560,Buena Vista City Public Schools,boardpage,https://buenaschools.org/our-district/board-of-education/,no
 VA,5100560,Buena Vista City Public Schools,funding,https://buenaschools.org/our-district/title-i-affirmative-action/,no
-VA,5102070,King And Queen County Public Schools,boardpage,https://www.kqps.net/page/king-and-queen-county-school-board,no
-VA,5102070,King And Queen County Public Schools,funding,https://www.kqps.net/page/21st-century-grant,no
+VA,5102070,King And Queen County Public Schools,boardpage,https://www.kqps.net/documents/school-board/245221,no
 VA,5102760,Norton City Public Schools,boardpage,https://www.nortonschools.org/BoardofEducation.aspx,no
 VA,5100390,Bland County Public Schools,boardpage,https://www.bland.k12.va.us/apps/pages/index.jsp?uREC_ID=4475578&type=d&pREC_ID=2754294,no
 VA,5100390,Bland County Public Schools,funding,https://www.bland.k12.va.us/apps/pages/index.jsp?uREC_ID=4475577&type=d&pREC_ID=2754300,no
@@ -6585,6 +6587,7 @@ WI,5501050,Beloit School District,boardpage,https://www.sdb.k12.wi.us/board-of-e
 WI,5501050,Beloit School District,funding,https://www.sdb.k12.wi.us/our-district/esser-funds-update,no
 WI,5506030,Hamilton School District,boarddocs,https://go.boarddocs.com/nj/hamiltonschools/Board.nsf/Public,no
 WI,5502550,Chippewa Falls Area School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032143,yes
+WI,5508610,Manitowoc School District,boardpage,https://manitowoc.legistar.com/Calendar.aspx,no
 WI,5511100,Oregon School District,boarddocs,https://go.boarddocs.com/wi/sdoregon/Board.nsf/vpublic?open,no
 WI,5507290,Kaukauna Area School District,boarddocs,https://go.boarddocs.com/wi/kasd/Board.nsf/Public,no
 WI,5508820,Marshfield School District,boarddocs,https://go.boarddocs.com/wi/marshfield/Board.nsf/Public,no

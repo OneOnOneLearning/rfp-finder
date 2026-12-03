@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T07:08:50+00:00",
+ "updated": "2026-12-03T08:51:26+00:00",
  "states": {
   "AK": {
    "count": 31,
    "hot": 0
   },
   "AL": {
-   "count": 267,
+   "count": 268,
    "hot": 0
   },
   "AR": {
@@ -198,12 +198,12 @@
    "hot": 0
   }
  },
- "sources": 6730,
- "checked_ever": 6730,
+ "sources": 6733,
+ "checked_ever": 6733,
  "run": {
-  "ok": 516,
-  "problem": 291,
-  "skipped": 106
+  "ok": 2956,
+  "problem": 1554,
+  "skipped": 110
  },
- "new": 16
+ "new": 1
 }
