@@ -1,25 +1,110 @@
 {
- "updated": "2026-12-03T08:51:26+00:00",
+ "updated": "2026-12-04T08:10:54+00:00",
  "items": [
   {
-   "id": "96a97b784d8dd78c",
-   "district": "Trussville City School District",
-   "state": "AL",
-   "leaid": "0100013",
+   "id": "12f1f2c77e9418bc",
+   "district": "Lower Township School District",
+   "state": "NJ",
+   "leaid": "3409150",
    "source": "Board meeting",
-   "meeting": "Board meeting",
-   "date": "2026-12-08",
-   "url": "https://trussville.org/wp-content/uploads/2026/12/v3_public_packet_for_Dec_8.pdf",
+   "meeting": "Agenda",
+   "date": "2026-12-02",
+   "url": "https://lowertwpschools.com/announcements/12-2-26-agenda.pdf",
    "categories": [
-    "Competitor"
+    "Funding"
    ],
    "hot": false,
    "terms": [
-    "kaplan"
+    "title i",
+    "title iii"
    ],
-   "snippet": "Councilor Horton then gave Councilor Farr\u2019s reports. He promoted various Library events, including Kaplan Learning Center\u2019s ACT preparation workshop on November 21, monthly book club for adults & a ceramics class. Also, Parks & Recreation is hosting Deck the Fields wiffle ball tournament with the Fire Department on Nov...",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
+   "snippet": "2. On the recommendation of the School Business Administrator, that the Lower Township Board of Education to accept the Title I and Title III Carryover funds in the amounts listed below, to be spent in FY2027: Title I - $53,659.00 Title III - $ 210.00 3....",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "b3d56dd180d02327",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-04",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220321.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "federal funds",
+    "grant funds"
+   ],
+   "snippet": "...DRESS AND GROOMING 2271 - COLLEGE CREDIT PLUS PROGRAM 2370.01 - BLENDED LEARNING 5511 - DRESS AND GROOMING 6110 - GRANT FUNDS 6114 - COST PRINCIPLES - SPENDING FEDERAL FUNDS 6325 - PROCUREMENT - FEDERAL GRANTS/FUNDS 6423 - USE OF CREDIT CARDS 8500 - FOOD SERVICES 12....",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "17353d3947ee9845",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-04",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda2204182.pdf",
+   "categories": [
+    "Services",
+    "Funding"
+   ],
+   "hot": true,
+   "terms": [
+    "extended learning",
+    "summer learning",
+    "esser"
+   ],
+   "snippet": "...rtunity will receive payment up to, but not to exceed, $900.00. These payments will be issued using the district\u2019s ESSER II allocation and are aligned with the Extended Learning Opportunities submitted to the Ohio Department of Education....",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "5acf473aea8f85f1",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-04",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda2204182.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "title i"
+   ],
+   "snippet": "TOTAL SPECIAL REVENUE FUNDS 401 Auxiliary Service -3,000 499 Misc. State Grants 70,090 572 Title I 49,448 584 Student Support & Academic Enrichment -13,047 587 Preschool Handicap -223 590 Improving Teacher Quality -3,339 Total Special Revenue Funds 99,929 DEBT SERVICE FUNDS 002 Bond Retirement 2,038 Total Debt Service...",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "id": "6c05be3f3eef9689",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-04",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda2204182.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser"
+   ],
+   "snippet": "4. Additionally, the Project may be funded by federal ESSER grant funding. Accordingly, this procurement also complies with procurement requirements under...",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
   }
  ]
 }
