@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:10:54+00:00",
+ "updated": "2026-12-05T15:45:44+00:00",
  "states": {
   "AK": {
    "count": 31,
@@ -82,8 +82,8 @@
    "hot": 0
   },
   "MI": {
-   "count": 356,
-   "hot": 24
+   "count": 357,
+   "hot": 25
   },
   "MN": {
    "count": 138,
@@ -110,8 +110,8 @@
    "hot": 0
   },
   "NE": {
-   "count": 50,
-   "hot": 0
+   "count": 53,
+   "hot": 1
   },
   "NH": {
    "count": 19,
@@ -198,12 +198,12 @@
    "hot": 0
   }
  },
- "sources": 6733,
- "checked_ever": 6733,
+ "sources": 6735,
+ "checked_ever": 6735,
  "run": {
-  "problem": 439,
-  "ok": 847,
-  "skipped": 114
+  "ok": 516,
+  "problem": 309,
+  "skipped": 94
  },
- "new": 5
+ "new": 4
 }

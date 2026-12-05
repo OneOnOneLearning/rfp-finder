@@ -1506,10 +1506,10 @@ IA,1914160,Hinton Community School District,funding,https://www.hintonschools.or
 IA,1903480,Alta-Aurelia Community School District,funding,https://portal.alta.org/events/event-registration/?id=29341299-6ED8-F111-BDA1-000D3A00A09D,no
 IA,1927600,Sumner-Fredericksburg Community School District,boardpage,https://www.sumnerschools.org/school-board,no
 IA,1904650,Bellevue Community School District,boarddocs,https://go.boarddocs.com/oh/bellevue/Board.nsf/Public,no
-IA,1918330,Manson Northwest Webster Community School District,boardpage,https://www.manson.org/page/school-board,no
-IA,1923160,Pleasantville Community School District,boarddocs,https://go.boarddocs.com/ny/pvufsd/Board.nsf/Public,no
 IA,1931290,West Sioux Community School District,boarddocs,https://www.boarddocs.com/ny/wscs/Board.nsf/Public,no
 IA,1931290,West Sioux Community School District,funding,https://www.wscschools.org/directory/federal-title-grants,no
+IA,1918330,Manson Northwest Webster Community School District,boardpage,https://www.manson.org/page/school-board,no
+IA,1923160,Pleasantville Community School District,boarddocs,https://go.boarddocs.com/ny/pvufsd/Board.nsf/Public,no
 IA,1921660,Ogden Community School District,boardpage,https://www.ogdenschools.org/district/school_board/,no
 IA,1923190,Pocahontas Area Community School District,boardpage,https://www.pacsd.org/page/school-board,no
 IA,1917460,Logan-Magnolia Community School District,boardpage,https://www.loganschools.org/board-of-education,no
@@ -2947,6 +2947,7 @@ MN,2720550,Melrose Public School District,boardpage,https://www.melroseschools.o
 MN,2720550,Melrose Public School District,funding,https://www.melroseschools.org/title-i-parent-policy,no
 MN,2717520,Lake City Public School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032174,yes
 MN,2718330,Luverne Public School District,boardpage,https://luverne.org/government/minutes-agendas.html,no
+MN,2732850,Sauk Centre Public School District,funding,"https://saukherald.com/marketplace/26_holyfamilyschool_messer_h38,97145",no
 MN,2709720,Crookston Public School District,boardpage,https://www.crookston.k12.mn.us/school-board,no
 MN,2709720,Crookston Public School District,funding,https://www.crookston.k12.mn.us/services-2,no
 MN,2700182,Redwood Area School District,boardpage,https://www.redwoodareaschools.com/page/schoolboard,no
@@ -4045,6 +4046,7 @@ NY,3606060,Byram Hills Central School District,boardpage,https://www.byramschool
 NY,3606060,Byram Hills Central School District,funding,https://www.byramschools.org/academics/title-i-services,no
 NY,3615900,Johnson City Central School District,boardpage,https://www.jcschools.com/district/BoardofEducationPage,no
 NY,3603180,Ardsley Union Free School District,boarddocs,https://go.boarddocs.com/ny/aufsdny/Board.nsf/Public,no
+NY,3626310,Scotia-Glenville Central School District,boardpage,https://www.scotiaschools.org/page/board-of-trustees,no
 NY,3618600,Cheektowaga-Maryvale Union Free School District,boardpage,https://www.cheektowagak12.org/board-of-education01/board-of-education-members,no
 NY,3618180,Malone Central School District,boarddocs,https://go.boarddocs.com/Home.nsf/WebSupport?Open&login,no
 NY,3615510,Island Trees Union Free School District,boardpage,https://www.islandtrees.org/board-of-education,no
@@ -4241,10 +4243,10 @@ NY,3619830,Moriah Central School District,funding,https://moriahk12.org/grants/,
 NY,3631290,Whitehall Central School District,boardpage,https://www.whitehallschools.org/apps/pages/index.jsp?uREC_ID=1563627&type=d&pREC_ID=1695558,no
 NY,3618540,Marion Central School District,boardpage,https://www.marionschools.net/school_board,no
 NY,3618540,Marion Central School District,funding,https://www.marionschools.net/departments/grants_federal_programs,no
-NY,3622140,South Seneca Central School District,boardpage,https://SOUTHSENECA.ORG/board-of-education,no
-NY,3622140,South Seneca Central School District,funding,https://SOUTHSENECA.ORG/title-i-information,no
 NY,3611070,Fillmore Central School District,boardpage,https://www.fillmorecentral.org/page/board-of-education-information,no
 NY,3611070,Fillmore Central School District,funding,https://www.fillmorecentral.org/page/essers-use-of-funds,no
+NY,3622140,South Seneca Central School District,boardpage,https://SOUTHSENECA.ORG/board-of-education,no
+NY,3622140,South Seneca Central School District,funding,https://SOUTHSENECA.ORG/title-i-information,no
 NY,3629910,Warrensburg Central School District,boarddocs,https://go.boarddocs.com/ny/warrensburg/Board.nsf/Public,no
 NY,3619260,Middleburgh Central School District,boarddocs,https://www.boarddocs.com/ny/middleburghcsd/Board.nsf/vpublic?open,no
 NY,3609360,Duanesburg Central School District,boarddocs,https://go.boarddocs.com/ny/duanesburg/Board.nsf/Public,no

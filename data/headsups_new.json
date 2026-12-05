@@ -1,80 +1,75 @@
 {
- "updated": "2026-12-04T08:10:54+00:00",
+ "updated": "2026-12-05T15:45:44+00:00",
  "items": [
   {
-   "id": "12f1f2c77e9418bc",
-   "district": "Lower Township School District",
-   "state": "NJ",
-   "leaid": "3409150",
+   "id": "4646640947fa5b3f",
+   "district": "Mason Consolidated Schools",
+   "state": "MI",
+   "leaid": "2623100",
    "source": "Board meeting",
-   "meeting": "Agenda",
+   "meeting": "12-02-26 Pending Minutes - Regular Meeting (pdf) Download",
    "date": "2026-12-02",
-   "url": "https://lowertwpschools.com/announcements/12-2-26-agenda.pdf",
+   "url": "https://img1.wsimg.com/blobby/go/5987c705-a8da-49df-8678-0d2c67044529/downloads/a06b357b-a347-47c2-8ae7-7a6ef644c803/12-02-26_Pending%20Minutes%20-%20Regular%20Meeting.pdf?ver=1796408331795",
    "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "title i",
-    "title iii"
-   ],
-   "snippet": "2. On the recommendation of the School Business Administrator, that the Lower Township Board of Education to accept the Title I and Title III Carryover funds in the amounts listed below, to be spent in FY2027: Title I - $53,659.00 Title III - $ 210.00 3....",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "id": "b3d56dd180d02327",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-04",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220321.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "federal funds",
-    "grant funds"
-   ],
-   "snippet": "...DRESS AND GROOMING 2271 - COLLEGE CREDIT PLUS PROGRAM 2370.01 - BLENDED LEARNING 5511 - DRESS AND GROOMING 6110 - GRANT FUNDS 6114 - COST PRINCIPLES - SPENDING FEDERAL FUNDS 6325 - PROCUREMENT - FEDERAL GRANTS/FUNDS 6423 - USE OF CREDIT CARDS 8500 - FOOD SERVICES 12....",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "id": "17353d3947ee9845",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-04",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda2204182.pdf",
-   "categories": [
-    "Services",
-    "Funding"
+    "Services"
    ],
    "hot": true,
    "terms": [
-    "extended learning",
-    "summer learning",
-    "esser"
+    "tutoring"
    ],
-   "snippet": "...rtunity will receive payment up to, but not to exceed, $900.00. These payments will be issued using the district\u2019s ESSER II allocation and are aligned with the Extended Learning Opportunities submitted to the Ohio Department of Education....",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "snippet": "Academics and Programs: Applied for $287,261 from the 35p grant for high impact tutoring. This will help target struggling students by utilizing a state approved vendor to do tutoring individually or in small groups. Personnel and Leadership:...",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
   },
   {
-   "id": "5acf473aea8f85f1",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
+   "id": "a7921cc6761b9f98",
+   "district": "Johnson County Central Public Schools",
+   "state": "NE",
+   "leaid": "3100176",
    "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-04",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda2204182.pdf",
+   "meeting": "January 2015",
+   "date": "2026-12-05",
+   "url": "https://www.jccentral.org/vimages/shared/vnews/stories/46a68013eb92d/JCC%20BOE%20Meeting%20Minutes%20-%20Jan%202015.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "after school program"
+   ],
+   "snippet": "A. The ZAP program has been amended to provide for an after school program. SUPERINTENDENT\u2019S REPORT Superintendent Moles reported on the following:...",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "0aa59de20270efd3",
+   "district": "Johnson County Central Public Schools",
+   "state": "NE",
+   "leaid": "3100176",
+   "source": "Board meeting",
+   "meeting": "October 2014",
+   "date": "2026-12-05",
+   "url": "https://www.jccentral.org/vimages/shared/vnews/stories/46a68013eb92d/JCC%20BOE%20Meeting%20Minutes%20-%20Oct%202014.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": true,
+   "terms": [
+    "occupational therapy services"
+   ],
+   "snippet": "...g at 7:50 p.m. PUBLIC COMMENT PERIOD Dave Nachtigal of PRTS spoke to the Board about the termination of PRTS\u2019 contract with the school for Physical Therapy and Occupational Therapy services. COMMUNICATION WITH THE BOARD BOARD COMMITTEE REPORT PRINCIPALS\u2019 REPORTS Principal Jon Rother reported on the following:...",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "id": "1b48ec0cac481679",
+   "district": "Johnson County Central Public Schools",
+   "state": "NE",
+   "leaid": "3100176",
+   "source": "Board meeting",
+   "meeting": "October 2014",
+   "date": "2026-12-05",
+   "url": "https://www.jccentral.org/vimages/shared/vnews/stories/46a68013eb92d/JCC%20BOE%20Meeting%20Minutes%20-%20Oct%202014.pdf",
    "categories": [
     "Funding"
    ],
@@ -82,29 +77,9 @@
    "terms": [
     "title i"
    ],
-   "snippet": "TOTAL SPECIAL REVENUE FUNDS 401 Auxiliary Service -3,000 499 Misc. State Grants 70,090 572 Title I 49,448 584 Student Support & Academic Enrichment -13,047 587 Preschool Handicap -223 590 Improving Teacher Quality -3,339 Total Special Revenue Funds 99,929 DEBT SERVICE FUNDS 002 Bond Retirement 2,038 Total Debt Service...",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "id": "6c05be3f3eef9689",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-04",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda2204182.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "esser"
-   ],
-   "snippet": "4. Additionally, the Project may be funded by federal ESSER grant funding. Accordingly, this procurement also complies with procurement requirements under...",
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "snippet": "A. The Title I Family Night on Oct. 3 was a success....",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
   }
  ]
 }
