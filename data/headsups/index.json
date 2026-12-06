@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:45:44+00:00",
+ "updated": "2026-12-06T15:49:15+00:00",
  "states": {
   "AK": {
    "count": 31,
@@ -198,12 +198,12 @@
    "hot": 0
   }
  },
- "sources": 6735,
- "checked_ever": 6735,
+ "sources": 6741,
+ "checked_ever": 6741,
  "run": {
-  "ok": 516,
-  "problem": 309,
-  "skipped": 94
+  "ok": 2954,
+  "problem": 1553,
+  "skipped": 104
  },
- "new": 4
+ "new": 0
 }
