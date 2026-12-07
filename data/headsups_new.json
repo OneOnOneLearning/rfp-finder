@@ -1,4 +1,126 @@
 {
- "updated": "2026-12-06T15:49:15+00:00",
- "items": []
+ "updated": "2026-12-07T18:24:41+00:00",
+ "items": [
+  {
+   "id": "d9ca6c8bf3c06eb1",
+   "district": "Potterville Public Schools",
+   "state": "MI",
+   "leaid": "2629160",
+   "source": "Board meeting",
+   "meeting": "PDF File 12.07.2026 Regular Meeting Agenda",
+   "date": "2026-12-07",
+   "url": "https://potterville-cdn.fxbrt.com/downloads/boe/2026-agenda_packets/12.07.2026_regular_meeting_agenda.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "paraprofessional"
+   ],
+   "snippet": "Custodian, Special Education Teacher \u25a0 Resignations: Shannon Murphy, Elementary Paraprofessional \u25a0 New Hires: None \u25a0 Transfers:...",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "584cec49e4227f6e",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-07",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "summer learning"
+   ],
+   "snippet": "6. Plan and implement summer learning and supplemental after-school activities. 7....",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "265eb444ef1a65a7",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-07",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "federal programs"
+   ],
+   "snippet": "6. Administrative Report \uf0b7 District Update \uf0b7 Federal Programs Update 7....",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "f3a2d5e4824afaad",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-07",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser"
+   ],
+   "snippet": "Swartzel Performing Arts Center Page 19 MEMORANDUM OF UNDERSTANDING REGARDING STIPENDS VIA ESSER FUNDS FINNEYTOWN LOCAL SCHOOL DISTRICT BOARD OF EDUCATION AND FINNEYTOWN EDUCATION ASSOCIATION This Memorandum of Understanding (\u201cMOU\u201d) is entered into by and between the Board of Education of the Finneytown Local School Di...",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "f9564616862280cd",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-07",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser",
+    "title i"
+   ],
+   "snippet": "...District have been responsible for challenging and additional responsibilities due to COVID-19; and WHEREAS, Elementary and Secondary School Emergency Relief (ESSER) Fund dollars were appropriated to state education agencies (SEAs) based on the previous year's Title I shares, with 90% allocated to local education agen...",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "id": "1ce09d5fcdcacf88",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-07",
+   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser"
+   ],
+   "snippet": "...es agree that all listed positions are defined as \"nominal\" and shall be treated as with such a designation. MEMORANDUM OF UNDERSTANDING REGARDING STIPENDS VIA ESSER FUNDS FINNEYTOWN LOCAL SCHOOL DISTRICT BOARD OF EDUCATION AND FINNEYTOWN ASSOCIATION OF SUPPORT PERSONNEL This Memorandum of Understanding (\u201cMOU\u201d) is ente...",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  }
+ ]
 }

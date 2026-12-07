@@ -4647,11 +4647,11 @@ OH,3904951,Paint Valley Local School District,boardpage,https://www.paintvalleyl
 OH,3904951,Paint Valley Local School District,funding,https://www.paintvalleylocalschools.org/schools/elementary-school/title-i,no
 OH,3904832,Jackson-Milton Local School District,boardpage,https://www.jacksonsd.org/board-of-education/boe-home,no
 OH,3904832,Jackson-Milton Local School District,funding,https://www.jacksonsd.org/about-our-district/jackson-education-foundation/what-we-sponsor-grant-and-program-information,no
-OH,3904582,Hillsdale Local School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032071,yes
-OH,3904582,Hillsdale Local School District,funding,https://www.hillsdale.k12.oh.us/departments/academic-services/title-one/title-i-parent-engagement-policy,no
+OH,3904471,St. Bernard-Elmwood Place City School District,boardpage,https://www.sbepschools.org/school-board,no
 OH,3904533,Covington Exempted Village School District,boarddocs,https://go.boarddocs.com/oh/covev/Board.nsf/Public?open,no
 OH,3904533,Covington Exempted Village School District,funding,https://www.covington.k12.oh.us/news-article/~board/district-news/post/spanish-class-builds-library-with-miami-county-foundation-grant,no
-OH,3904471,St. Bernard-Elmwood Place City School District,boardpage,https://www.sbepschools.org/school-board,no
+OH,3904582,Hillsdale Local School District,boardpage,https://simbli.eboardsolutions.com/Policy/PolicyListing.aspx?S=36032071,yes
+OH,3904582,Hillsdale Local School District,funding,https://www.hillsdale.k12.oh.us/departments/academic-services/title-one/title-i-parent-engagement-policy,no
 OH,3904604,Fayetteville-Perry Local School District,boardpage,https://www.fpls.us/page/board-of-education,no
 OH,3904604,Fayetteville-Perry Local School District,funding,https://www.fpls.us/page/title-i-reading,no
 OH,3904523,Bridgeport Exempted Village School District,boardpage,https://www.bridgeportschools.net/protected/EventView.aspx?id=8IBUUIY2B,no
@@ -4723,6 +4723,7 @@ OK,4007620,Choctaw/Nicoma Park Schools,boardpage,https://www.cnpschools.org/cnp-
 OK,4007620,Choctaw/Nicoma Park Schools,funding,https://www.cnpschools.org/cnp-district/arp-esser-fund-usage-plan,no
 OK,4023970,Piedmont Public Schools,boardpage,https://www.piedmontschools.org/district/board-of-education,no
 OK,4023970,Piedmont Public Schools,funding,https://www.piedmontschools.org/departments/special-services/federal-programs,no
+OK,4010350,Durant Public Schools,boardpage,https://www.durant.org/129,no
 OK,4013560,Guthrie Public Schools,funding,https://www.guthrie.org/about-us/grants-and-sponsorships,no
 OK,4002430,Ada Public Schools,funding,https://adanews.ada.org/ada-news/2026/november/ada-receives-cdc-grant-to-advance-antibiotic-stewardship-tissue-graft-safety-in-dentistry/,no
 OK,4003180,Ardmore Public Schools,boardpage,https://www.ardmoreschools.org/page/our-board,no
@@ -5393,10 +5394,10 @@ PA,4206060,Clarion Area School District,boarddocs,https://www.google.com/url?q=h
 PA,4213290,Homer-Center School District,boardpage,https://www.homercenter.org/apps/pages/index.jsp?uREC_ID=1248567&type=d&pREC_ID=1474323,no
 PA,4213290,Homer-Center School District,funding,https://www.homercenter.org/apps/pages/index.jsp?uREC_ID=1106888&type=d&pREC_ID=2343731,no
 PA,4211190,Greenwood School District,boardpage,https://www.greenwoodsd.org/o/gsd/page/school-board,no
-PA,4226040,Western Beaver County School District,boardpage,https://www.westernbeaver.org/page/school-board,no
-PA,4226040,Western Beaver County School District,funding,https://www.westernbeaver.org/page/districts-arp-esser-funds,no
 PA,4220460,Rochester Area School District,boardpage,https://www.rasd.org/administration/school-board,no
 PA,4220460,Rochester Area School District,funding,https://www.rasd.org/our-district/elementary/title-1,no
+PA,4226040,Western Beaver County School District,boardpage,https://www.westernbeaver.org/page/school-board,no
+PA,4226040,Western Beaver County School District,funding,https://www.westernbeaver.org/page/districts-arp-esser-funds,no
 PA,4203420,Berlin Brothersvalley School District,boarddocs,https://go.boarddocs.com/pa/brlb/Board.nsf/goto?open&id=D64HNZ496289,no
 PA,4203420,Berlin Brothersvalley School District,funding,https://ourschools.bbsd.com/support-services/title-i-reading-intervention,no
 PA,4206430,Conemaugh Valley School District,boardpage,https://www.cvk12.org/apps/pages/index.jsp?uREC_ID=4455147&type=d,no
