@@ -1,126 +1,45 @@
 {
- "updated": "2026-12-07T18:24:41+00:00",
+ "updated": "2026-12-08T07:02:35+00:00",
  "items": [
   {
-   "id": "d9ca6c8bf3c06eb1",
-   "district": "Potterville Public Schools",
+   "id": "64460ffd95994505",
+   "district": "Mason Consolidated Schools",
    "state": "MI",
-   "leaid": "2629160",
+   "leaid": "2623100",
    "source": "Board meeting",
-   "meeting": "PDF File 12.07.2026 Regular Meeting Agenda",
-   "date": "2026-12-07",
-   "url": "https://potterville-cdn.fxbrt.com/downloads/boe/2026-agenda_packets/12.07.2026_regular_meeting_agenda.pdf",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "paraprofessional"
-   ],
-   "snippet": "Custodian, Special Education Teacher \u25a0 Resignations: Shannon Murphy, Elementary Paraprofessional \u25a0 New Hires: None \u25a0 Transfers:...",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "id": "584cec49e4227f6e",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-07",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
+   "meeting": "12-02-26 Pending Minutes - Regular Meeting (pdf) Download",
+   "date": "2026-12-02",
+   "url": "https://img1.wsimg.com/blobby/go/5987c705-a8da-49df-8678-0d2c67044529/downloads/a06b357b-a347-47c2-8ae7-7a6ef644c803/12-02-26_Pending%20Minutes%20-%20Regular%20Meeting.pdf?ver=1796662255595",
    "categories": [
     "Services"
    ],
-   "hot": false,
+   "hot": true,
    "terms": [
-    "summer learning"
+    "tutoring"
    ],
-   "snippet": "6. Plan and implement summer learning and supplemental after-school activities. 7....",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
+   "snippet": "Academics and Programs: Applied for $287,261 from the 35p grant for high impact tutoring. This will help target struggling students by utilizing a state approved vendor to do tutoring individually or in small groups. Personnel and Leadership:...",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
   },
   {
-   "id": "265eb444ef1a65a7",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-07",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
+   "id": "d00d434f6ba3ebea",
+   "district": "Waynesboro City Public Schools",
+   "state": "VA",
+   "leaid": "5103930",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-08",
+   "url": "https://www.waynesboro.k12.va.us/page/title-1",
    "categories": [
     "Funding"
    ],
    "hot": false,
    "terms": [
-    "federal programs"
-   ],
-   "snippet": "6. Administrative Report \uf0b7 District Update \uf0b7 Federal Programs Update 7....",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "id": "f3a2d5e4824afaad",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-07",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "esser"
-   ],
-   "snippet": "Swartzel Performing Arts Center Page 19 MEMORANDUM OF UNDERSTANDING REGARDING STIPENDS VIA ESSER FUNDS FINNEYTOWN LOCAL SCHOOL DISTRICT BOARD OF EDUCATION AND FINNEYTOWN EDUCATION ASSOCIATION This Memorandum of Understanding (\u201cMOU\u201d) is entered into by and between the Board of Education of the Finneytown Local School Di...",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "id": "f9564616862280cd",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-07",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "esser",
     "title i"
    ],
-   "snippet": "...District have been responsible for challenging and additional responsibilities due to COVID-19; and WHEREAS, Elementary and Secondary School Emergency Relief (ESSER) Fund dollars were appropriated to state education agencies (SEAs) based on the previous year's Title I shares, with 90% allocated to local education agen...",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "id": "1ce09d5fcdcacf88",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-07",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda220516D.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "esser"
-   ],
-   "snippet": "...es agree that all listed positions are defined as \"nominal\" and shall be treated as with such a designation. MEMORANDUM OF UNDERSTANDING REGARDING STIPENDS VIA ESSER FUNDS FINNEYTOWN LOCAL SCHOOL DISTRICT BOARD OF EDUCATION AND FINNEYTOWN ASSOCIATION OF SUPPORT PERSONNEL This Memorandum of Understanding (\u201cMOU\u201d) is ente...",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07"
+   "snippet": "Title I Information | Waynesboro Skip to content...",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
   }
  ]
 }

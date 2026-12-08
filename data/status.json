@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:21:45+00:00",
+ "updated": "2026-12-08T06:59:54+00:00",
  "sources": [
   {
    "name": "Aberdeen School District - Bids",
@@ -16,7 +16,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.aadusd.k12.ca.us/district-info/rfp-request-for-proposals",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.aadusd.k12.ca.us/district-info/rfp-request-for-proposals"
@@ -56,7 +56,7 @@
    "state": "OH",
    "type": "page",
    "url": "https://www.akronschools.com/district/departments/purchasing-services",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.akronschools.com/district/departments/purchasing-services"
@@ -196,7 +196,7 @@
    "state": "WI",
    "type": "page",
    "url": "https://www.ashwaubenon.k12.wi.us/about-our-district/departments/business-services",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.ashwaubenon.k12.wi.us/about-our-district/departments/business-services"
@@ -546,7 +546,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.brsd.org/district-news-post-details/~board/blue-ridge-school-district-news/post/equipment-list-for-sealed-bid",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.brsd.org/district-news-post-details/~board/blue-ridge-school-district-news/post/equipment-list-for-sealed-bid"
@@ -1196,7 +1196,7 @@
    "state": "WA",
    "type": "page",
    "url": "https://www.coupeville.k12.wa.us/departments/maintenance/coupeville-school-district-maintenance-rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.coupeville.k12.wa.us/departments/maintenance/coupeville-school-district-maintenance-rfp"
@@ -1476,7 +1476,7 @@
    "state": "NH",
    "type": "page",
    "url": "https://www.sau70.org/departments/current-bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.sau70.org/departments/current-bids"
@@ -2256,7 +2256,7 @@
    "state": "OK",
    "type": "page",
    "url": "https://www.haworth.org/board-of-education/public-notices",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.haworth.org/board-of-education/public-notices"
@@ -2446,7 +2446,7 @@
    "state": "MS",
    "type": "page",
    "url": "https://www.hollandalesd.org/rfps",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hollandalesd.org/rfps"
@@ -2456,7 +2456,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.homerschools.net/district1/request-for-proposals",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.homerschools.net/district1/request-for-proposals"
@@ -2636,7 +2636,7 @@
    "state": "GA",
    "type": "page",
    "url": "https://www.johnson.k12.ga.us/about-us/rfpbid-requests",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.johnson.k12.ga.us/about-us/rfpbid-requests"
@@ -2866,7 +2866,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.lakeview.k12.pa.us/departments/business-office",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.lakeview.k12.pa.us/departments/business-office"
@@ -3146,7 +3146,7 @@
    "state": "AL",
    "type": "page",
    "url": "https://www.marengo.k12.al.us/department/business-and-finance/invitation-to-bid",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.marengo.k12.al.us/department/business-and-finance/invitation-to-bid"
@@ -3236,7 +3236,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.millsd.us/district-info/business-office-staff-and-resources",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.millsd.us/district-info/business-office-staff-and-resources"
@@ -3626,7 +3626,7 @@
    "state": "IL",
    "type": "page",
    "url": "https://www.ogsd.net/departments/informationeducation-technology-department/technology-bid-opportunities",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.ogsd.net/departments/informationeducation-technology-department/technology-bid-opportunities"
@@ -3716,7 +3716,7 @@
    "state": "MA",
    "type": "page",
    "url": "https://www.oldrochester.org/departments/business-finance",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.oldrochester.org/departments/business-finance"
@@ -4066,7 +4066,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://www.pitman.org/_T7_R573.php",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 404 Client Error: Not Found for url: https://www.pitman.org/_T7_R573.php"
@@ -4696,7 +4696,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.srtx.org/departments/business-office/bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.srtx.org/departments/business-office/bids"
@@ -4726,7 +4726,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.svpanthers.org/departments/business-administration/purchasingbidsrfps",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.svpanthers.org/departments/business-administration/purchasingbidsrfps"
@@ -4966,10 +4966,10 @@
    "state": "IA",
    "type": "page",
    "url": "https://www.southwinn.com/notice-to-bidders-noi-rfp-rfq",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
-   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.southwinn.com', port=443): Max retries exceeded with url: /notice-to-bidders-noi-rfp-rfq (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.southwinn.com', port=44"
+   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.southwinn.com/notice-to-bidders-noi-rfp-rfq"
   },
   {
    "name": "Southern Kern Unified School District - Bids",
@@ -5556,7 +5556,7 @@
    "state": "CA",
    "type": "page",
    "url": "http://www.venturausd.org/services/business-services/purchasing",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.venturausd.org/services/business-services/purchasing"
@@ -5966,7 +5966,7 @@
    "state": "NY",
    "type": "page",
    "url": "https://www.wcschools.com/departments/finance/bidrfp-information",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.wcschools.com/departments/finance/bidrfp-information"
@@ -6066,7 +6066,7 @@
    "state": "OH",
    "type": "page",
    "url": "https://www.zanesville.k12.oh.us/board/bid-notices-rfps-rfqs",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "error",
    "found": 0,
    "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.zanesville.k12.oh.us/board/bid-notices-rfps-rfqs"
@@ -6096,7 +6096,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://www.abseconschools.org/cms/One.aspx?portalId=336735&pageId=387580",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6106,7 +6106,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://adamstownshipschools.org/district-usf-rfp.php",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6186,7 +6186,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.agisd.com/page/bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6226,7 +6226,7 @@
    "state": "SC",
    "type": "page",
    "url": "https://www.allendalenj.gov/news/bids/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6286,7 +6286,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.ascisd.net/apps/pages/index.jsp?uREC_ID=344210&type=d&pREC_ID=751448",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6296,7 +6296,7 @@
    "state": "IA",
    "type": "page",
    "url": "https://www.ankenyschools.org/departments/business-finance/rfps/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6406,7 +6406,7 @@
    "state": "NY",
    "type": "page",
    "url": "https://www.avon.org/bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6506,7 +6506,7 @@
    "state": "AR",
    "type": "page",
    "url": "https://www.beardenschools.org/erate-rfp-2025",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6516,7 +6516,7 @@
    "state": "NY",
    "type": "page",
    "url": "https://www.brcsd.org/49780_2",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6526,7 +6526,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.beecherschools.org/page/rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6546,7 +6546,7 @@
    "state": "OH",
    "type": "page",
    "url": "https://www.bellairek12.org/district/school_board/r_f_p_information",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -6726,7 +6726,7 @@
    "state": "MN",
    "type": "page",
    "url": "https://bloomingprairiemn.gov/index.asp?SEC=4D03D8BD-11C1-4D98-94E8-DC30010FDAD5",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7096,7 +7096,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.casscityschools.org/our-district/rfps/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7156,7 +7156,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.cpisd.net/purchasing",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7183,20 +7183,20 @@
   },
   {
    "name": "Central Valley School District - Bids",
-   "state": "WA",
+   "state": "PA",
    "type": "page",
-   "url": "https://www.cvsd.org/apps/pages/index.jsp?uREC_ID=1230877&type=d&pREC_ID=1488209",
-   "checked_at": "2026-12-06T15:44:21+00:00",
+   "url": "https://www.centralvalleysd.org/bids-and-proposals",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
   },
   {
    "name": "Central Valley School District - Bids",
-   "state": "PA",
+   "state": "WA",
    "type": "page",
-   "url": "https://www.centralvalleysd.org/bids-and-proposals",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "url": "https://www.cvsd.org/apps/pages/index.jsp?uREC_ID=1230877&type=d&pREC_ID=1488209",
+   "checked_at": "2026-12-06T15:44:21+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7276,7 +7276,7 @@
    "state": "NE",
    "type": "page",
    "url": "https://www.chase.com/personal/credit-cards/education/basics/procurement-documents-guide",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7386,7 +7386,7 @@
    "state": "AL",
    "type": "page",
    "url": "https://irp.cdn-website.com/c80a38b3/files/uploaded/2026+HVAC+Bid+26-008.pdf",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7536,7 +7536,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.comfort.txed.net/33311_3",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7616,7 +7616,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.cornellsd.org/apps/pages/index.jsp?uREC_ID=444979&type=d&pREC_ID=1394284",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7736,7 +7736,7 @@
    "state": "VA",
    "type": "page",
    "url": "https://www.culpeperschools.org/page/bid-requests",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7786,7 +7786,7 @@
    "state": "MN",
    "type": "page",
    "url": "https://www.dasselcokato.com/articles/featured-stories-enterprisedispatch/cokato-city-council-reviews-police-contract-options-approves-housing-rfp-and-finalizes-school-watermain-project/?pubid=enterprisedispatch",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7826,7 +7826,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.deckerville.k12.mi.us/page/rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -7856,7 +7856,7 @@
    "state": "AK",
    "type": "page",
    "url": "https://www.dgsd.us/apps/pages/index.jsp?uREC_ID=4404952&type=d&pREC_ID=2649546",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8006,7 +8006,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.durand.k12.mi.us/apps/pages/index.jsp?uREC_ID=1188164&type=d&pREC_ID=2580659",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8046,7 +8046,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://business-finance.eaglepassisd.net/General-Information",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8076,7 +8076,7 @@
    "state": "NY",
    "type": "page",
    "url": "https://www.erschools.org/business-office",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8146,7 +8146,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://www.edgewater.org/applications-rfp/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8346,7 +8346,7 @@
    "state": "OH",
    "type": "page",
    "url": "https://www.flsd.org/public-notices",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8376,7 +8376,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.fairfieldpaschools.org/bids-proposals",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8446,7 +8446,7 @@
    "state": "AZ",
    "type": "page",
    "url": "https://www.fusd1.org/information-for-vendors",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8486,7 +8486,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.fortcherry.org/RequestforProposalsBids.aspx",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8606,7 +8606,7 @@
    "state": "KS",
    "type": "page",
    "url": "https://www.usd365.org/78751_1",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8906,7 +8906,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://www.haledon.org/apps/pages/index.jsp?uREC_ID=307317&type=d&pREC_ID=2668563",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8946,7 +8946,7 @@
    "state": "KS",
    "type": "page",
    "url": "https://www.usd440.com/page/invitation-for-bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -8976,7 +8976,7 @@
    "state": "NH",
    "type": "page",
    "url": "https://www.hampsteadschools.net/page/request-for-proposal-bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9016,7 +9016,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.hbpirates.org/documents/district/rfps/current-rfps/445078",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9046,7 +9046,7 @@
    "state": "OR",
    "type": "page",
    "url": "https://www.craneedu.org/home/contracts-rfps-bids-etc",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9116,7 +9116,7 @@
    "state": "AZ",
    "type": "page",
    "url": "https://www.heberovergaardschools.org/business-services",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9176,7 +9176,7 @@
    "state": "KS",
    "type": "page",
    "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1343/Hesston_Usd_460/0a41b4ba-c810-4904-817d-81441d9d2350/Hesston-Middle-School-Restoration-RFP-9.15.2026-%281%29.pdf?disposition=inline",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9206,7 +9206,7 @@
    "state": "FL",
    "type": "page",
    "url": "https://www.hdsb.org/procurement",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9266,7 +9266,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.hopesdk6.org/rfp-rfq-information",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9386,7 +9386,7 @@
    "state": "AL",
    "type": "page",
    "url": "https://www.jacksonk12.org/rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9406,7 +9406,7 @@
    "state": "MS",
    "type": "page",
    "url": "https://www.jcpsd.net/rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9416,7 +9416,7 @@
    "state": "KS",
    "type": "page",
    "url": "https://www.usd340.org/page/procurement-rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9456,7 +9456,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.jvsd.org/request-for-bids/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9476,7 +9476,7 @@
    "state": "MT",
    "type": "page",
    "url": "https://www.kalispell.com/Bids.aspx",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9636,7 +9636,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.lacklandisd.net/purchasing-cooperatives",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9666,7 +9666,7 @@
    "state": "IL",
    "type": "page",
    "url": "https://www.district106.net/modules.php?name=district_finances&file=bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9906,7 +9906,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.lexingtonisd.net/apps/pages/index.jsp?uREC_ID=368561&type=d&pREC_ID=2206686",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -9926,7 +9926,7 @@
    "state": "IL",
    "type": "page",
    "url": "https://www.libertyville.com/how_do_i/bid_opportunities.php",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10016,7 +10016,7 @@
    "state": "MA",
    "type": "page",
    "url": "https://www.longmeadowma.gov/391/Bids-RFPs",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10036,7 +10036,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.lmusd.net/Departments/Business-Services/Bids--Requests-for-Proposals/index.html",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10106,7 +10106,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.luling.txed.net/page/rfp-rfq-postings-na",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10123,20 +10123,20 @@
   },
   {
    "name": "Macon County School District - Bids",
-   "state": "TN",
+   "state": "GA",
    "type": "page",
-   "url": "https://www.maconk12.org/files/user/217/file/P_Card.pdf",
-   "checked_at": "2026-12-06T15:44:21+00:00",
+   "url": "https://www.macon.k12.ga.us/documents/rfp,-budget,-and-audits/-request-for-proposals-(rfps)/486653",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
   },
   {
    "name": "Macon County School District - Bids",
-   "state": "GA",
+   "state": "TN",
    "type": "page",
-   "url": "https://www.macon.k12.ga.us/documents/rfp,-budget,-and-audits/-request-for-proposals-(rfps)/486653",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "url": "https://www.maconk12.org/files/user/217/file/P_Card.pdf",
+   "checked_at": "2026-12-06T15:44:21+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10156,7 +10156,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.madisondistrict.org/departments/business--finance/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10166,7 +10166,7 @@
    "state": "OH",
    "type": "page",
    "url": "https://www.mplsd.org/Maintenance.aspx",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10206,7 +10206,7 @@
    "state": "NJ",
    "type": "page",
    "url": "http://mantuatownship.com/public-notices/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10286,7 +10286,7 @@
    "state": "NH",
    "type": "page",
    "url": "https://www.mascenic.org/documents/departments-/finance-and-operation/open-bids/rfps/rfps/405427",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10326,7 +10326,7 @@
    "state": "AR",
    "type": "page",
    "url": "https://www.mcgeheeschools.org/district/open-bid-request",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10346,7 +10346,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.mcswain.k12.ca.us/apps/pages/index.jsp?uREC_ID=1062826&type=d&pREC_ID=1357852",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10636,7 +10636,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://www.moorestown.nj.us/Bids.aspx",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10686,7 +10686,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://morencibulldogs.org/o/mas/page/bids-rfps",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10716,7 +10716,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.mlusd.net/documents/departments/facilities---bond---m%26o/rfq-%2F-rfp-%2F-bids/20808180",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10746,7 +10746,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.meusd.org/Departments/Facilities/Contractors---Bids--Prequalifications/index.html",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10786,7 +10786,7 @@
    "state": "IN",
    "type": "page",
    "url": "https://www.munster.org/egov/apps/document/center.egov?view=browse&eGov_searchTitle=&eGov_searchType=66&eGov_searchDepartment=&eGov_searchCategory=&eGov_searchTopic=&eGov_searchYear=&eGov_searchSubmit=Search",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -10996,7 +10996,7 @@
    "state": "VA",
    "type": "page",
    "url": "https://norfolkpublicschools.org/district/business-services/current-rfp.html",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11076,7 +11076,7 @@
    "state": "UT",
    "type": "page",
    "url": "https://www.nsanpete.org/departments/finance/planned-projects-and-bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11406,7 +11406,7 @@
    "state": "NY",
    "type": "page",
    "url": "https://www.pawlingschools.org/business-services",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11416,7 +11416,7 @@
    "state": "IA",
    "type": "page",
    "url": "https://www.pcmschools.org/apps/pages/index.jsp?uREC_ID=2374446&type=d&pREC_ID=2561662",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11486,7 +11486,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.pewittcisd.net/publiclistings",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11566,7 +11566,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.planada.org/apps/pages/index.jsp?uREC_ID=574502&type=d&pREC_ID=1820523",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11646,7 +11646,7 @@
    "state": "WI",
    "type": "page",
    "url": "https://nwitimes.com/news/local/article_7ff9913d-5895-4c94-a39b-021d5825f0ad.html",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11677,16 +11677,6 @@
    "type": "page",
    "url": "https://www.pgs.k12.va.us/bids-and-rfp-postings",
    "checked_at": "2026-12-06T15:44:21+00:00",
-   "status": "ok",
-   "found": 0,
-   "message": ""
-  },
-  {
-   "name": "Prince George'S County Public Schools - Bids",
-   "state": "MD",
-   "type": "page",
-   "url": "https://www.pgcps.org/inside-scoop-blog/2026-2027/inaugural-pgcps-education-marketplace-draws-more-than-1000-entrepreneurs-seeking-contracting-opportunities",
-   "checked_at": "2026-12-07T18:21:45+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11816,7 +11806,7 @@
    "state": "NM",
    "type": "page",
    "url": "https://www.ratonschools.com/rfp.html",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11826,7 +11816,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.ravennaschools.org/ourdistrict/rps-bid-opportunities/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11946,7 +11936,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://riverrougeschools.org/district/finance/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -11966,7 +11956,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.rivieraisd.us/documents/about-us/business-office/request-for-proposals/vehicle-rfp-packet/404396",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12046,7 +12036,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://www.roselleschools.org/legal-notices/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 3,
    "message": ""
@@ -12106,7 +12096,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.sscisd.net/purchasing",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12126,7 +12116,7 @@
    "state": "AR",
    "type": "page",
    "url": "https://salemschools.net/district/e-rate-rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12226,7 +12216,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.sandusky.k12.mi.us/apps/pages/index.jsp?uREC_ID=855164&type=d&pREC_ID=2713416",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12236,7 +12226,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=3047671&type=d&pREC_ID=2348328",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12246,7 +12236,7 @@
    "state": "CA",
    "type": "page",
    "url": "http://www.syvuhsd.org/apps/pages/bids/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12306,7 +12296,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.schoolcraftschools.org/page/rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12406,7 +12396,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.shenangoschools.org/district/rfps-bids/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12476,7 +12466,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://soledadusd.org/current-rfps-and-projects",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12536,7 +12526,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://www.shrsd.org/rfp",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12596,7 +12586,7 @@
    "state": "PA",
    "type": "page",
    "url": "https://www.swasd.org/business-office",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12786,7 +12776,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.sturgisps.org/businessoffice",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12806,7 +12796,7 @@
    "state": "NY",
    "type": "page",
    "url": "https://www.swcsd.org/apps/pages/index.jsp?uREC_ID=4382796&type=d&pREC_ID=2589380",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -12876,7 +12866,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.taftisd.net/page/bid-proposalsrfqsrfps",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13126,7 +13116,7 @@
    "state": "NY",
    "type": "page",
    "url": "https://www.tuckahoeschools.org/apps/pages/index.jsp?uREC_ID=4460496&type=d&pREC_ID=2726536",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 1,
    "message": ""
@@ -13156,7 +13146,7 @@
    "state": "AL",
    "type": "page",
    "url": "https://www.tuscaloosa.com/bids/closed",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13246,7 +13236,7 @@
    "state": "CA",
    "type": "page",
    "url": "https://www.vallelindo.k12.ca.us/apps/pages/index.jsp?uREC_ID=1192622&type=d&pREC_ID=1698118",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13286,7 +13276,7 @@
    "state": "TX",
    "type": "page",
    "url": "https://www.vvisd.org/public-notices",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13316,7 +13306,7 @@
    "state": "MI",
    "type": "page",
    "url": "https://www.vassar.k12.mi.us/page/rfp-open-bids",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13346,7 +13336,7 @@
    "state": "NJ",
    "type": "page",
    "url": "https://wanaquenj.gov/index.asp?SEC=949BC044-32A6-46D0-BB9E-CB77F15E6B73&Type=B_BASIC",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13396,7 +13386,7 @@
    "state": "OR",
    "type": "page",
    "url": "https://www.warrentonschools.com/apps/pages/index.jsp?uREC_ID=1461859&type=d&pREC_ID=1662150",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13436,7 +13426,7 @@
    "state": "IL",
    "type": "page",
    "url": "https://westchicago.org/doing-business-with-the-city-of-west-chicago/",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13556,7 +13546,7 @@
    "state": "GA",
    "type": "page",
    "url": "https://www.wilkinson.k12.ga.us/documents/request-for-proposals-(rfps)/774067",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13616,7 +13606,7 @@
    "state": "IL",
    "type": "page",
    "url": "https://www.worthschools.org/business-services",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
@@ -13706,7 +13696,7 @@
    "state": "AK",
    "type": "page",
    "url": "https://www.yupiit.org/cms/One.aspx?portalId=27676475&pageId=27953270",
-   "checked_at": "2026-12-05T15:42:43+00:00",
+   "checked_at": "2026-12-08T06:59:54+00:00",
    "status": "ok",
    "found": 0,
    "message": ""
