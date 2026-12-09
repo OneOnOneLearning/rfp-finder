@@ -1,45 +1,125 @@
 {
- "updated": "2026-12-08T07:02:35+00:00",
+ "updated": "2026-12-09T05:29:25+00:00",
  "items": [
   {
-   "id": "64460ffd95994505",
-   "district": "Mason Consolidated Schools",
-   "state": "MI",
-   "leaid": "2623100",
+   "id": "c01650237cb9a731",
+   "district": "Trussville City School District",
+   "state": "AL",
+   "leaid": "0100013",
    "source": "Board meeting",
-   "meeting": "12-02-26 Pending Minutes - Regular Meeting (pdf) Download",
-   "date": "2026-12-02",
-   "url": "https://img1.wsimg.com/blobby/go/5987c705-a8da-49df-8678-0d2c67044529/downloads/a06b357b-a347-47c2-8ae7-7a6ef644c803/12-02-26_Pending%20Minutes%20-%20Regular%20Meeting.pdf?ver=1796662255595",
+   "meeting": "Board meeting",
+   "date": "2026-12-08",
+   "url": "https://trussville.org/wp-content/uploads/2026/12/v4_public_packet_for_Dec_8.pdf",
+   "categories": [
+    "Competitor"
+   ],
+   "hot": false,
+   "terms": [
+    "kaplan"
+   ],
+   "snippet": "Councilor Horton then gave Councilor Farr\u2019s reports. He promoted various Library events, including Kaplan Learning Center\u2019s ACT preparation workshop on November 21, monthly book club for adults & a ceramics class. Also, Parks & Recreation is hosting Deck the Fields wiffle ball tournament with the Fire Department on Nov...",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "96388c526b48a7f0",
+   "district": "East Lyme School District",
+   "state": "CT",
+   "leaid": "0901320",
+   "source": "Board meeting",
+   "meeting": "Minutes",
+   "date": "2026-12-11",
+   "url": "https://www.elsd.org/wp-content/uploads/2026/12/11-17-26-Board-Meeting-Minutes.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "instructional aide"
+   ],
+   "snippet": "Approve the correction of the approved transfer of Ms. Heather Whipple from a part-time Pre-K Instructional Aide to a full-time Instructional Aide at Renn Elementary, 5.5 hours to 7.5 hours per day with co-pay benefits, retro-active to October 19, 2026 when the replacement was filled. 3....",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "96388c526b48a7f0",
+   "district": "East Longmeadow School District",
+   "state": "MA",
+   "leaid": "2504500",
+   "source": "Board meeting",
+   "meeting": "Minutes",
+   "date": "2026-12-11",
+   "url": "https://www.elsd.org/wp-content/uploads/2026/12/11-17-26-Board-Meeting-Minutes.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "instructional aide"
+   ],
+   "snippet": "Approve the correction of the approved transfer of Ms. Heather Whipple from a part-time Pre-K Instructional Aide to a full-time Instructional Aide at Renn Elementary, 5.5 hours to 7.5 hours per day with co-pay benefits, retro-active to October 19, 2026 when the replacement was filled. 3....",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "476d9b7b4926878b",
+   "district": "Fowlerville Community Schools",
+   "state": "MI",
+   "leaid": "2614730",
+   "source": "Board meeting",
+   "meeting": "12/07/2026",
+   "date": "2026-12-07",
+   "url": "https://fowlerville2024-cdn.fxbrt.com/downloads/_news_/board_packet_for_review_1.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "tutoring"
+   ],
+   "snippet": "Ringle provided an update on the status of the 99h Robotics, 35n (round 2) and 31aa Mental Health grants. The District is preparing to apply for the 35p Tutoring grant. Other - None A motion was made by Ms....",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
+  },
+  {
+   "id": "bb15fe43e580a6d6",
+   "district": "North Schuylkill School District",
+   "state": "PA",
+   "leaid": "4210110",
+   "source": "Board meeting",
+   "meeting": "December 9, 2026 (Reorganization) board agenda",
+   "date": "2026-12-09",
+   "url": "https://www.northschuylkill.net/pdf/boardofeducation/boardagendas/2026/120926.pdf",
    "categories": [
     "Services"
    ],
    "hot": true,
    "terms": [
-    "tutoring"
+    "after school program"
    ],
-   "snippet": "Academics and Programs: Applied for $287,261 from the 35p grant for high impact tutoring. This will help target struggling students by utilizing a state approved vendor to do tutoring individually or in small groups. Personnel and Leadership:...",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "snippet": "...Manager effective July 1, 2028, through June 30, 2032. 6.2.2 A motion is requested to approve the following individuals as teachers for the Schuylkill ACHIEVE After School Program Cohort 11: Kyle Bryant The following motion items are in accordance with the NSSD/NSEA Collective Bargaining Agreement and District policie...",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   },
   {
-   "id": "d00d434f6ba3ebea",
-   "district": "Waynesboro City Public Schools",
-   "state": "VA",
-   "leaid": "5103930",
-   "source": "Budget / plan",
-   "meeting": "Title I / federal programs page",
-   "date": "2026-12-08",
-   "url": "https://www.waynesboro.k12.va.us/page/title-1",
+   "id": "869069e9e3971633",
+   "district": "North Schuylkill School District",
+   "state": "PA",
+   "leaid": "4210110",
+   "source": "Board meeting",
+   "meeting": "December 9, 2026 (Reorganization) board agenda",
+   "date": "2026-12-09",
+   "url": "https://www.northschuylkill.net/pdf/boardofeducation/boardagendas/2026/120926.pdf",
    "categories": [
-    "Funding"
+    "New positions"
    ],
    "hot": false,
    "terms": [
-    "title i"
+    "paraprofessional"
    ],
-   "snippet": "Title I Information | Waynesboro Skip to content...",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "snippet": "...policies and procedures. 6.2.4 A motion is requested to approve, upon receipt of all appropriate documentation, the employment of Gavin Mentzer as a Substitute Paraprofessional. 6.2.5 A motion is requested to approve, upon receipt of all appropriate documentation, the employment of Addison Lesher as a Substitute Parapr...",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   }
  ]
 }

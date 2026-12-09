@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T07:02:35+00:00",
+ "updated": "2026-12-09T05:29:25+00:00",
  "states": {
   "AK": {
    "count": 31,
    "hot": 0
   },
   "AL": {
-   "count": 268,
+   "count": 269,
    "hot": 0
   },
   "AR": {
@@ -26,7 +26,7 @@
    "hot": 2
   },
   "CT": {
-   "count": 49,
+   "count": 50,
    "hot": 6
   },
   "DE": {
@@ -70,7 +70,7 @@
    "hot": 0
   },
   "MA": {
-   "count": 101,
+   "count": 102,
    "hot": 1
   },
   "MD": {
@@ -82,7 +82,7 @@
    "hot": 0
   },
   "MI": {
-   "count": 359,
+   "count": 360,
    "hot": 26
   },
   "MN": {
@@ -146,8 +146,8 @@
    "hot": 4
   },
   "PA": {
-   "count": 794,
-   "hot": 1
+   "count": 796,
+   "hot": 2
   },
   "RI": {
    "count": 3,
@@ -198,12 +198,12 @@
    "hot": 0
   }
  },
- "sources": 6743,
- "checked_ever": 6743,
+ "sources": 6744,
+ "checked_ever": 6744,
  "run": {
-  "ok": 515,
-  "problem": 306,
-  "skipped": 111
+  "ok": 2957,
+  "problem": 1571,
+  "skipped": 93
  },
- "new": 2
+ "new": 6
 }
