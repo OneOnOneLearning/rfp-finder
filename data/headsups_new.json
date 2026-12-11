@@ -1,15 +1,95 @@
 {
- "updated": "2026-12-10T09:39:46+00:00",
+ "updated": "2026-12-11T04:01:00+00:00",
  "items": [
   {
-   "id": "0dd2869218a86ea7",
-   "district": "Caldwell Parish School District",
-   "state": "LA",
-   "leaid": "2200360",
+   "id": "0195e6febedcc92a",
+   "district": "Mason Consolidated Schools",
+   "state": "MI",
+   "leaid": "2623100",
+   "source": "Board meeting",
+   "meeting": "12-02-26 Pending Minutes - Regular Meeting (pdf) Download",
+   "date": "2026-12-02",
+   "url": "https://img1.wsimg.com/blobby/go/5987c705-a8da-49df-8678-0d2c67044529/downloads/a06b357b-a347-47c2-8ae7-7a6ef644c803/12-02-26_Pending%20Minutes%20-%20Regular%20Meeting.pdf?ver=1796934673885",
+   "categories": [
+    "Services"
+   ],
+   "hot": true,
+   "terms": [
+    "tutoring"
+   ],
+   "snippet": "Academics and Programs: Applied for $287,261 from the 35p grant for high impact tutoring. This will help target struggling students by utilizing a state approved vendor to do tutoring individually or in small groups. Personnel and Leadership:...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "a8e261ec867f0927",
+   "district": "Cass City Public Schools",
+   "state": "MI",
+   "leaid": "2608400",
+   "source": "Board meeting",
+   "meeting": "January 2022",
+   "date": "2026-12-11",
+   "url": "https://casscity4-cdn.fxbrt.com/downloads/business_office/minutesregularjan2022.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser iii"
+   ],
+   "snippet": "Exams are over and Winter sports are in full swing. ESSER III: Extra hours for parapro\u2019s Summer school Student Achievement Coordinator Boilers Elementary Condensing Unit Unfinished Business:...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "ac702726b83e9720",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
    "source": "Budget / plan",
    "meeting": "Title I / federal programs page",
-   "date": "2026-12-10",
-   "url": "https://www.caldwelledu.org/apps/jobs/show_job.jsp?REC_ID=49203",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "paraprofessional"
+   ],
+   "snippet": "...al notice at the beginning of the school year about policies regarding student privacy and a parent\u2019s right to inspect. Highly Qualified Status of Teachers and Paraprofessional Parents have the right to request information about the professional qualification of their child\u2019s teacher. Parents may request the following...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "a39f629e051883bb",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "instructional assistant"
+   ],
+   "snippet": "...teacher and any other graduate certification or degrees held by the teacher. In addition, parents have the right to request qualification information about any instructional assistant that provides services to their child. Parents who would like to receive any of this information should provide their child\u2019s principal...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "52ee96548eb14494",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
    "categories": [
     "Funding"
    ],
@@ -18,82 +98,19 @@
     "federal programs",
     "title i"
    ],
-   "snippet": "...strative Assistant (12 Month Position) Title I Administrative Assistant (12 Month Position) Title Title I Administrative Assistant (12 Month Position) Location Federal Programs Building Description DUTIES AND RESPONSIBILITIES 1....",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "snippet": "Federal Programs \u2013 Federal Programs \u2013 McNairy County School District Federal Programs \u00bb Federal Programs Federal Programs (Click on topic below to link to page) TITLE I, II, III, IV AND V INFORMATION BELOW Federal Programs Building 530 Mulberry Ave. Suite #2 Selmer, TN 38375 Telephone:...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
-   "id": "6471c465de9d95be",
-   "district": "Caldwell Parish School District",
-   "state": "LA",
-   "leaid": "2200360",
+   "id": "eef78d2a018ac8f9",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
    "source": "Budget / plan",
    "meeting": "Title I / federal programs page",
-   "date": "2026-12-10",
-   "url": "https://www.caldwelledu.org/apps/jobs/show_job.jsp?REC_ID=49203",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "title i",
-    "title ii"
-   ],
-   "snippet": "3. Maintaining books for Title I, Title II, Title V-B Reap, Title IVA SSAE, DSS, Redesign. 4....",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "id": "65adda7ef1dd80b1",
-   "district": "Caldwell Parish School District",
-   "state": "LA",
-   "leaid": "2200360",
-   "source": "Budget / plan",
-   "meeting": "Title I / federal programs page",
-   "date": "2026-12-10",
-   "url": "https://www.caldwelledu.org/apps/jobs/show_job.jsp?REC_ID=49203",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "title i",
-    "title ii"
-   ],
-   "snippet": "6. Request funds for reimbursement to State Department of Education for Title I, Title II, Title V-B REAP, Title IVA SSAE, DSS and Redesign 7....",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "id": "5fc8e82f62d617d7",
-   "district": "Caldwell Parish School District",
-   "state": "LA",
-   "leaid": "2200360",
-   "source": "Budget / plan",
-   "meeting": "Title I / federal programs page",
-   "date": "2026-12-10",
-   "url": "https://www.caldwelledu.org/apps/jobs/show_job.jsp?REC_ID=49203",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "title i",
-    "title ii"
-   ],
-   "snippet": "7. Do quarterly periodic expense reports to State Department of Education for Title I, Title II, Title V-B REAP, Title IVA SSAE, DSS and Redesign. 8....",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
-  },
-  {
-   "id": "5b0c4936d6b48400",
-   "district": "Caldwell Parish School District",
-   "state": "LA",
-   "leaid": "2200360",
-   "source": "Budget / plan",
-   "meeting": "Title I / federal programs page",
-   "date": "2026-12-10",
-   "url": "https://www.caldwelledu.org/apps/jobs/show_job.jsp?REC_ID=49203",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
    "categories": [
     "Funding"
    ],
@@ -101,51 +118,283 @@
    "terms": [
     "title i"
    ],
-   "snippet": "12. Prepare monthly payroll information for Title I Office. 13....",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "snippet": "...rove: academic achievement reading/math skills professional development instruction technology practices English language acquisition safety parent involvement Title I A Title I provides formula grant to school districts which allocate most of the funds to individual Title I schools based on their number of economicall...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
-   "id": "1d99ba2dc1bb10a4",
-   "district": "Closter Borough School District",
-   "state": "NJ",
-   "leaid": "3403390",
-   "source": "Board meeting",
-   "meeting": "December 10, 2026 \u2013 Agenda",
-   "date": "2026-12-10",
-   "url": "https://ecs-cluster-bucket-wsos-prod-c3.s3.us-west-2.amazonaws.com/uploads/sites/23/December-10-2026-Agenda.pdf",
+   "id": "e5beda97f69c0934",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
    "categories": [
-    "New positions"
+    "Funding"
    ],
    "hot": false,
    "terms": [
-    "paraprofessionals"
+    "title i",
+    "title ii",
+    "title iii",
+    "title iv"
    ],
-   "snippet": "B. APPROVAL - Substitute Teachers/Paraprofessionals/Custodians Motion to approve the following substitute teachers/paraprofessionals/custodians for the 2026-2027 school Year: Name Certification Felice Dhan Substitute Certification Olivia DeMartini Substitute Certification...",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "snippet": "...Schoolwide Programs. These programs work to raise the achievement of low performing students by improving instruction throughout the entire school, thus using Title I funds to serve all children. Title I funds may be used for a variety of services and activities, but are most commonly used for instruction in reading a...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
-   "id": "a3d98ccadd95e192",
-   "district": "Finneytown Local School District",
-   "state": "OH",
-   "leaid": "3904733",
-   "source": "Board meeting",
-   "meeting": "Regular Meeting",
-   "date": "2026-12-10",
-   "url": "https://finneytown.org/wp-content/uploads/2022/06/Agenda2206202.pdf",
+   "id": "7a3507ff0e58851c",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "title i",
+    "title iii"
+   ],
+   "snippet": "...or: teacher recruitment professional development educational technology parental involvement activities activities authorized under Safe and Drug Free Schools, Title I, and Title III PARENT NOTIFICATIONS: Student Privacy Parents are given annual notice at the beginning of the school year about policies regarding studen...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "cd8f138eaf52c448",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "title i"
+   ],
+   "snippet": "...onal Progress (NAEP) McNairy County Schools shall inform parents if their child has been selected to participate in the NAEP assessment. Parent Involvement All Title I schools hold annual meetings to discuss their school-parent compacts and family engagement plans. In compliance with Title I, you have a right to be inv...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "759aef04f77dd599",
+   "district": "Mcnairy County School District",
+   "state": "TN",
+   "leaid": "4702880",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.mcnairycountyschools.com/apps/pages/index.jsp?uREC_ID=3213958&type=d&pREC_ID=2363666",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "federal programs"
+   ],
+   "snippet": "Each school in McNairy County has developed a family compact that parents should have received. You may contact your child\u2019s school or the Federal Programs Office for an additional copy or to provide input. Limited English Proficient Program Eligibilty and Homeless Children McNairy County Schools provide a language ins...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "5b6f8e9bcaff657a",
+   "district": "Chesterfield County Public Schools",
+   "state": "VA",
+   "leaid": "5100840",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.oneccps.org/title-i/",
    "categories": [
     "Services",
-    "New positions"
+    "Funding"
    ],
-   "hot": true,
+   "hot": false,
    "terms": [
-    "extended learning",
-    "tutor"
+    "supplemental instruction",
+    "title i"
    ],
-   "snippet": "...mended that the Board approve payment to the following tutor, who will provide services as needed, effective August 1, 2022 through July 31, 2023: Shannon Ford Extended Learning Support $31.13/hr Finneytown Local School District Regular Meeting, June 20, 2022 Finneytown Secondary Campus Media Center Page 7 i) Approval...",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10"
+   "snippet": "...variety of instructional resources, professional development and materials that complement school division\u2019s initiatives provide individual and/or small group supplemental instruction promote self-esteem to help children reach their full potential provide extended day opportunities before and after school extend the s...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "c3dcc37450e5c4df",
+   "district": "Amery School District",
+   "state": "WI",
+   "leaid": "5500300",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.amerysd.k12.wi.us/district/title-1---part-a-programs.cfm",
+   "categories": [
+    "New positions",
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "paraprofessionals",
+    "title i, part a"
+   ],
+   "snippet": "...A requirements, parents and guardians have the right to receive information about: The professional qualifications of their child's teachers and instructional paraprofessionals. Notification if their child is taught for four or more consecutive weeks by a teacher who does not meet applicable state certification or lic...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "c36508b95b14440f",
+   "district": "Amery School District",
+   "state": "WI",
+   "leaid": "5500300",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.amerysd.k12.wi.us/district/title-1---part-a-programs.cfm",
+   "categories": [
+    "New positions",
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "paraprofessionals",
+    "title i"
+   ],
+   "snippet": "...he teacher's college major, degrees earned, and additional graduate certifications or degrees, including their fields of study. Qualifications of Instructional Paraprofessionals Instructional paraprofessionals support student learning by working alongside classroom teachers to provide additional academic assistance. As...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "fb220c7de0910d33",
+   "district": "Amery School District",
+   "state": "WI",
+   "leaid": "5500300",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.amerysd.k12.wi.us/district/title-1---part-a-programs.cfm",
+   "categories": [
+    "New positions",
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "paraprofessionals",
+    "title i"
+   ],
+   "snippet": "...ncy through an approved assessment or other state-approved qualification pathway. Parents and guardians may request information regarding the qualifications of paraprofessionals providing instructional support to their children. Notification of Teacher Qualifications Federal law requires Title I schools to notify paren...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "f0df5f959ccaf5dc",
+   "district": "Amery School District",
+   "state": "WI",
+   "leaid": "5500300",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.amerysd.k12.wi.us/district/title-1---part-a-programs.cfm",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "title 1",
+    "title i",
+    "title i, part a"
+   ],
+   "snippet": "School District of Amery - Title 1 - Part A Programs Text Options White Text Black Background Black Text White Background Yellow Text Black Background White Text Red Background Increase Font Size Decrease Font Size Link Options Underline All Links Revert All Changes Skip to Content Close Schools Menu Schools Amery High...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "9361673409da4fed",
+   "district": "Amery School District",
+   "state": "WI",
+   "leaid": "5500300",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.amerysd.k12.wi.us/district/title-1---part-a-programs.cfm",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "title i, part a"
+   ],
+   "snippet": "...t performance through Wisconsin's accountability systems. Professional Qualifications of Teachers Parents and guardians of students attending schools receiving Title I, Part A funding have the right to request information regarding the professional qualifications of their child's classroom teachers. Upon request, the d...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "297e9bc18e18ed31",
+   "district": "Amery School District",
+   "state": "WI",
+   "leaid": "5500300",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.amerysd.k12.wi.us/district/title-1---part-a-programs.cfm",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "title i"
+   ],
+   "snippet": "...consin ESSA Accountability Reports \u2013 Access federal accountability information, including school identifications and student group performance. Questions About Title I or Your Right to Know? The School District of Amery values open communication and encourages families to reach out with questions about our Schoolwide T...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "b2969a70479925a0",
+   "district": "Greenfield School District",
+   "state": "WI",
+   "leaid": "5505940",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-11",
+   "url": "https://www.greenfield.k12.wi.us/community/teacher-student-grants.cfm",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "grant funds"
+   ],
+   "snippet": "...or June meeting grant applications, if the request isn't received by the due date, it will be placed on the August meeting agenda for the coming year. Approved grant funds must be spent prior to June 15th . No funds will be carried over to the following year unless previously approved by the GEF Board....",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "id": "e2aa070084491b62",
+   "district": "Deforest Area School District",
+   "state": "WI",
+   "leaid": "5503180",
+   "source": "Board meeting",
+   "meeting": "Members & School Board Election Resources",
+   "date": "2026-12-11",
+   "url": "https://www.deforest.k12.wi.us/district/board-members.cfm",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser"
+   ],
+   "snippet": "...Board of Education Governance Officer Village of DeForest - Term 2025-2028 Coker, Brian Board of Education Vice President Village of DeForest - Term 2024-2027 Esser, Sue Board of Education Governance Officer At-Large - Term 2024-2027 Hahn, Jeff Board of Education Town of Leeds/Vienna - Term 2024-2027 Leonhart, Linda B...",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   }
  ]
 }
