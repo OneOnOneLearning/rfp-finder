@@ -1,87 +1,88 @@
 {
- "updated": "2026-12-12T22:08:17+00:00",
+ "updated": "2026-12-13T21:17:24+00:00",
  "items": [
   {
-   "id": "288e18f460620d0b",
-   "district": "Wyoming Public Schools",
-   "state": "MI",
-   "leaid": "2636570",
+   "id": "6aa2de5a5298efde",
+   "district": "Cutter-Morning Star School District",
+   "state": "AR",
+   "leaid": "0504860",
    "source": "Board meeting",
-   "meeting": "December 14, 2026 - Board Meeting - 6:00 PM - Agenda",
-   "date": "2026-12-14",
-   "url": "https://wyomingps.org/downloads/_news_/12.14.26_board_agenda.pdf",
+   "meeting": "Board Agenda December 16, 2026 PDF",
+   "date": "2026-12-16",
+   "url": "https://www.eaglesnest.dsc.k12.ar.us/media/website_pages/about-our-district/our-board-members/board-meeting-agendas/December-16-2026-Board-Meeting-Agenda.pdf",
    "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "interventionist"
-   ],
-   "snippet": "8. Meaghan Jeurink, Academic Interventionist @ OP, Eff 1/4/27 9....",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "025e9aa36bd5db12",
-   "district": "Wyoming Public Schools",
-   "state": "MI",
-   "leaid": "2636570",
-   "source": "Board meeting",
-   "meeting": "December 14, 2026 - Board Meeting - 6:00 PM - Agenda",
-   "date": "2026-12-14",
-   "url": "https://wyomingps.org/downloads/_news_/12.14.26_board_agenda.pdf",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "interventionist"
-   ],
-   "snippet": "9. Monica Hernandez, Academic Interventionist @ West, Eff 1/4/27 10....",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "0bcdd070a98a0d9f",
-   "district": "Wyoming Public Schools",
-   "state": "MI",
-   "leaid": "2636570",
-   "source": "Board meeting",
-   "meeting": "December 14, 2026 - Board Meeting - 6:00 PM - Agenda",
-   "date": "2026-12-14",
-   "url": "https://wyomingps.org/downloads/_news_/12.14.26_board_agenda.pdf",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "interventionist"
-   ],
-   "snippet": "2. PKVW Interventionist, FMLA, Eff 1/4/27 - Up to 12 weeks 3....",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
-  },
-  {
-   "id": "9c3518d1bdd6aaaf",
-   "district": "North Schuylkill School District",
-   "state": "PA",
-   "leaid": "4210110",
-   "source": "Board meeting",
-   "meeting": "December 9, 2026 (Reorganization) board brief",
-   "date": "2026-12-09",
-   "url": "https://www.northschuylkill.net/pdf/boardofeducation/boardbriefs/2026/120926.pdf",
-   "categories": [
-    "Services",
-    "New positions"
+    "Services"
    ],
    "hot": true,
    "terms": [
-    "after school program",
-    "paraprofessionals"
+    "tutoring"
    ],
-   "snippet": "...ment contract for Robert Amos, Business Manager, effective July 1, 2028, through June 30, 2032 the following individual as a teacher for the Schuylkill ACHIEVE After School Program: Kyle Bryant a childbearing/childrearing leave request for Rachael Damiter the following individuals as Substitute Paraprofessionals: Gavin...",
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12"
+   "snippet": "Approval of 2027-2028 and 2028-2029 Calendars e. Approval of After School Tutoring Hourly Rate Increase 6....",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "id": "3e4815be68f97756",
+   "district": "Benzie County Central School",
+   "state": "MI",
+   "leaid": "2604950",
+   "source": "Board meeting",
+   "meeting": "December 14, 2026 - Regular - 7:00 PM",
+   "date": "2026-12-14",
+   "url": "https://benzieschools.net/downloads/boe/2025-agendas/december_14_2026_-_regular_-_700_pm.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "paraprofessional"
+   ],
+   "snippet": "Jon Grommons \u2013 6.5 Paraprofessional \u2013 Middle/High School 4....",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "id": "b5523dadcfc5e7b9",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-13",
+   "url": "https://finneytown.org/wp-content/uploads/2022/08/Agenda220815B.pdf",
+   "categories": [
+    "New positions",
+    "Funding"
+   ],
+   "hot": true,
+   "terms": [
+    "tutor",
+    "tutors",
+    "title i"
+   ],
+   "snippet": "...Hajer, effective dates changed to August 30, 2022 through June 30, 2023 (originally September 6, 2022 through June 30, 2023) h) Approval of Payment \u2013 Part-time Tutors* It is recommended that the Board approve payment for the following part-time tutors, effective August 1, 2022 through June 30, 2023: Carrie Klus, part-t...",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
+  },
+  {
+   "id": "0722d5ba07ac88ab",
+   "district": "Platteville School District",
+   "state": "WI",
+   "leaid": "5511850",
+   "source": "Board meeting",
+   "meeting": "Packet",
+   "date": "2026-12-14",
+   "url": "https://www.platteville.org/sites/default/files/fileattachments/airport_commission/meeting/packets/59735/12.14.2026_airport_commission_meeting_packet.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "federal funds"
+   ],
+   "snippet": "...th the BOA. Due to time constraints on executing projects, the airport is required to complete a master certified survey map of airport property purchased with federal funds at an estimated cost of $150,000. Pursuing this requires substantial upfront expenditure and forfeiting other projects, including entitlement-base...",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13"
   }
  ]
 }
