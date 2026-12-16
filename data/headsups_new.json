@@ -1,4 +1,169 @@
 {
- "updated": "2026-12-15T08:03:46+00:00",
- "items": []
+ "updated": "2026-12-16T04:17:37+00:00",
+ "items": [
+  {
+   "id": "5704e3f6eaf48264",
+   "district": "Terrebonne Parish School District",
+   "state": "LA",
+   "leaid": "2201740",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-16",
+   "url": "https://www.tpsd.org/employees/grants",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "grant funds"
+   ],
+   "snippet": "...ETTERS ARCHIVED 2023 - 2024 GEAUX GRANT NEWSLETTERS GRANT FORMS Guidelines for Funds Paid Directly to Teachers (PDF) TPSD Policy Regarding Items Purchased With Grant Funds (PDF) TPSD Grant Application Procedures (PDF) - Coming Soon TPSD Grant Received Form (Google Form) TPSD Intent to Apply (Google Form) PROJECT OPPORT...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "0ddf8a3e908de6c6",
+   "district": "Terrebonne Parish School District",
+   "state": "LA",
+   "leaid": "2201740",
+   "source": "Budget / plan",
+   "meeting": "TPSD Policy Regarding Items Purchased With Grant Funds (PDF)",
+   "date": "2026-12-16",
+   "url": "https://campussuite-storage.s3.amazonaws.com/prod/1559171/b2c34754-eb7c-11ed-9aba-0a835f8e5691/2615801/e21b921e-0c41-11ee-9980-0276441d9407/file/TPSD%20Policy%20Regarding%20Items%20Purchased%20With%20Grant%20Funds.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "grant funds"
+   ],
+   "snippet": "TPSD Policy for items purchased with GRANT funds: Unless specified differently by the funding source (some sources state in the request for proposal guidelines that items must remain at the school or must remain with the grant writing teacher ), materials purchased by teachers with any grant monies:...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "77dc6647054e0c24",
+   "district": "Blanchester Local School District",
+   "state": "OH",
+   "leaid": "3904638",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-16",
+   "url": "https://www.blanschools.org/departments/curriculum/title-1/",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "title 1"
+   ],
+   "snippet": "Departments - Curriculum - Title 1 | Blanchester Local School District Skip to Main Content Title 1 Copied!...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "7f4941e05544111b",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-16",
+   "url": "https://finneytown.org/wp-content/uploads/2022/09/Agenda2209192.pdf",
+   "categories": [
+    "Services",
+    "New positions"
+   ],
+   "hot": true,
+   "terms": [
+    "tutoring services",
+    "tutors"
+   ],
+   "snippet": "...Tutors* It is recommended that the Board approve the following Home Instruction Tutors for the 2022-2023 school year (Home Instruction Tutors provide temporary tutoring services on an as-needed basis): Pat Evans Joseph Grothe Finneytown Local School District Regular Meeting, September 19, 2022 Finneytown Secondary Camp...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "4dec5a8f18b268b4",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-16",
+   "url": "https://finneytown.org/wp-content/uploads/2022/09/Agenda2209192.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": true,
+   "terms": [
+    "extended learning"
+   ],
+   "snippet": "...n Secondary Campus Media Center Page 10 Santanna Parker New Employee Orientation $100.00 Melissa Read New Employee Orientation $100.00 l) Approval of Payment \u2013 Extended Learning Opportunities* It is recommended that the Board approve payment to the following staff members who have performed duties outside of the regula...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "38b1ffb3b0844c21",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-16",
+   "url": "https://finneytown.org/wp-content/uploads/2022/09/Agenda2209192.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": false,
+   "terms": [
+    "extended learning"
+   ],
+   "snippet": "...l School District Secondary Campus Media Center from Richard Vorwerck on July 12, 2022. A cash donation of $265 to the Finneytown Local School District for the Extended Learning Opportunity Summer Program from the Northminster Presbyterian Church, 703 Compton Rd., Cincinnati, OH 45231 on August 3, 2022. A cash donation...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "1ab51929dba1e33e",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-16",
+   "url": "https://finneytown.org/wp-content/uploads/2022/09/Agenda2209192.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser",
+    "title i"
+   ],
+   "snippet": "...ance 20,000 300 Student Activity 300,000 401 Auxiliary Service 309,828 451 OneNet Connectivity 3,600 461 HSTW 8,329 499 Misc. State Grants 98,621 507 CARES Act ESSER 2,556,000 510 CARES Act CRF 0 516 Special Education, Part B 897,593 551 Limited English Proficient 19,584 572 Title I 357,447 584 Student Support & Academ...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "48863755dfb111cf",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-16",
+   "url": "https://finneytown.org/wp-content/uploads/2022/09/Agenda2209192.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser",
+    "esser iii"
+   ],
+   "snippet": "...e General Fund FY23* It is recommended that the Board approve the following advances from the General Fund: 001-7410-921 General Fund ($2,196.14) 507-5210-9032 ESSER II $2,196.14 001-7410-921 General Fund ($11,763.48) 507-5210-9023 ARP-ESSER III $11,763.48 This movement of funds represents a temporary advance to cover...",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:03:46+00:00",
+ "updated": "2026-12-16T04:17:37+00:00",
  "states": {
   "AK": {
    "count": 31,
@@ -66,7 +66,7 @@
    "hot": 0
   },
   "LA": {
-   "count": 92,
+   "count": 94,
    "hot": 0
   },
   "MA": {
@@ -134,8 +134,8 @@
    "hot": 0
   },
   "OH": {
-   "count": 292,
-   "hot": 9
+   "count": 298,
+   "hot": 11
   },
   "OK": {
    "count": 52,
@@ -198,12 +198,12 @@
    "hot": 0
   }
  },
- "sources": 6767,
- "checked_ever": 6767,
+ "sources": 6777,
+ "checked_ever": 6777,
  "run": {
-  "ok": 2945,
-  "problem": 1558,
-  "skipped": 110
+  "problem": 439,
+  "ok": 888,
+  "skipped": 117
  },
- "new": 0
+ "new": 8
 }
