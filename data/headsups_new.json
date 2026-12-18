@@ -1,385 +1,265 @@
 {
- "updated": "2026-12-17T13:02:52+00:00",
+ "updated": "2026-12-18T11:27:51+00:00",
  "items": [
   {
-   "id": "56cd7dbeecfc3bd0",
-   "district": "Community Consolidated School District 59",
-   "state": "IL",
-   "leaid": "1713770",
+   "id": "1ab690b42a82f4dc",
+   "district": "Wyoming Public Schools",
+   "state": "MI",
+   "leaid": "2636570",
    "source": "Board meeting",
-   "meeting": "Continue Reading Siga Leyendo",
-   "date": "2026-12-09",
-   "url": "https://www.ccsd59.org/news/board-update-12-9-2026",
+   "meeting": "PDF File 12.14.26 Board Briefs",
+   "date": "2026-12-14",
+   "url": "https://wyomingps.org/downloads/board-briefs/2026-board-briefs/12.14.26_board_briefs.pdf",
    "categories": [
-    "Funding"
+    "New positions"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "interventionist"
    ],
-   "snippet": "...ctions out of the Education Fund, so other specific budgets like transportation and building maintenance stay fully funded. Approval of FY27 School Maintenance Grant Award \u2013 8.03 The Board approved a $120,947.61 contract with Consolidated Flooring to replace the flooring in the multipurpose room and nearby hallways at...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "...6 James Navarro, Para @ ECC, Eff 11/17/26 Jessica Gomez, Para @ PKVW, Eff 12/7/26 Madeline Mast, Student Advocate @ West, Eff 12/1/26 Meaghan Jeurink, Academic Interventionist @ OP, Eff 1/4/27 Monica Hernandez, Academic Interventionist @ West, Eff 1/4/27 Shaylee Belkowski, Custodian @ WHS, Eff 11/17/26 Position Changes...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "a0c58fca54eec144",
-   "district": "Cass City Public Schools",
+   "id": "b69699ee0f0942ef",
+   "district": "Wyoming Public Schools",
    "state": "MI",
-   "leaid": "2608400",
+   "leaid": "2636570",
    "source": "Board meeting",
-   "meeting": "July 2021",
-   "date": "2026-12-17",
-   "url": "https://casscity4-cdn.fxbrt.com/downloads/board_of_education/minutesregularjuly2021gothic.pdf",
+   "meeting": "PDF File 12.14.26 Board Briefs",
+   "date": "2026-12-14",
+   "url": "https://wyomingps.org/downloads/board-briefs/2026-board-briefs/12.14.26_board_briefs.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "interventionist"
+   ],
+   "snippet": "...athy Boone, WIS Food Service, Eff 11/16/26 Mitchell Dahlstrom, 1st Grade Teacher @ West, Eff 11/16/26 Leaves of Absence: Bus Driver, FMLA, Eff 12/2/26-TBD PKVW Interventionist, FMLA, Eff 1/4/27 - Up to 12 weeks WJH Para, FMLA, Eff 10/30/26 - 10/29/27 Intermittent WJH Teacher, FMLA, Eff 11/16/26-TBD WHS Secretary, FMLA,...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "5f61b3b68e1ef9cb",
+   "district": "Irvington Township School District",
+   "state": "NJ",
+   "leaid": "3407680",
+   "source": "Board meeting",
+   "meeting": "12/16/2026 Board Meeting Agenda",
+   "date": "2026-12-16",
+   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
+   "categories": [
+    "Competitor"
+   ],
+   "hot": true,
+   "terms": [
+    "kaplan"
+   ],
+   "snippet": "DONORS CHOOSE-THURGOOD MARSHALL SCHOOL 107. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 UNIVERSITY ELEMENTARY SCHOOL 108. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 AUGUSTA PRESCHOOL ACADEMY 109. CLASSROOM FURNITURE PURCHAS...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "142633c82bbedaae",
+   "district": "Irvington Township School District",
+   "state": "NJ",
+   "leaid": "3407680",
+   "source": "Board meeting",
+   "meeting": "12/16/2026 Board Meeting Agenda",
+   "date": "2026-12-16",
+   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
+   "categories": [
+    "Competitor"
+   ],
+   "hot": true,
+   "terms": [
+    "kaplan"
+   ],
+   "snippet": "...ASSROOM FURNITURE PURCHASE (LAKESHORE LEARNING MATERIALS) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 THURGOOD MARSHALL ELEMENTARY SCHOOL 110. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 MADISON AVENUE ELEMENTARY SCHOOL 111. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY)...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "41ff7ccc75dfadc9",
+   "district": "Irvington Township School District",
+   "state": "NJ",
+   "leaid": "3407680",
+   "source": "Board meeting",
+   "meeting": "12/16/2026 Board Meeting Agenda",
+   "date": "2026-12-16",
+   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
    "categories": [
     "Services"
    ],
    "hot": false,
    "terms": [
-    "summer school program"
+    "academic intervention"
    ],
-   "snippet": "MOTION CARRIED. Superintendent Hartel reported to the board the numbers for our summer school program. There were 65 elementary students and...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "__________________________ Roll Call: VIRTUAL BOARD MEETING DECEMBER 16, 2026 22 ii PERSONNEL DECEMBER 16, 2026 (p) CTE ACADEMIC INTERVENTION SUPPORT FOR ENGLISH LANGUAGE LEARNERS (ELLs) & AT-RISK STUDENTS OFFICE OF ACCOUNTABILITY, ASSESSMENT, & CTE RESOLVED, that the Irvington Board of Education accepts the recommenda...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "1a40a82ceaf7a293",
-   "district": "Cass City Public Schools",
-   "state": "MI",
-   "leaid": "2608400",
+   "id": "01071977cf07650d",
+   "district": "Irvington Township School District",
+   "state": "NJ",
+   "leaid": "3407680",
    "source": "Board meeting",
-   "meeting": "July 2021",
-   "date": "2026-12-17",
-   "url": "https://casscity4-cdn.fxbrt.com/downloads/board_of_education/minutesregularjuly2021gothic.pdf",
+   "meeting": "12/16/2026 Board Meeting Agenda",
+   "date": "2026-12-16",
+   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
    "categories": [
     "Services"
    ],
    "hot": false,
    "terms": [
-    "summer school program"
+    "tutoring"
    ],
-   "snippet": "67 Jr/Sr high school students. The summer school program was very well received. Teacher Terri Maurer will not be returning to Cass City Schools in the fall....",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "__________________________ Roll Call: (u) NJSLA AFTER SCHOOL TUTORING AND TEST PREP-GROVE STREET RESOLVED, that the Irvington Board of Education accepts the recommendation of the Superintendent of Schools and appoints Shonda Moore and Kelly Stern to run the NJSLA After School Tutoring and Test Prep. The focus is to pre...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "a7a0c6cb1c6a22c5",
-   "district": "Allendale Borough School District",
+   "id": "0e46b0a53a5904b6",
+   "district": "Irvington Township School District",
    "state": "NJ",
-   "leaid": "3400750",
+   "leaid": "3407680",
    "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
+   "meeting": "12/16/2026 Board Meeting Agenda",
+   "date": "2026-12-16",
+   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
    "categories": [
-    "Funding"
+    "Services"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "after school program"
    ],
-   "snippet": "...D, that the Mayor and Council of the Borough of Allendale wish to enter into a grant agreement with the County of Bergen for the purpose of using a $421,360.00 grant award from the 2026 Funding Round of the Bergen County Open Space, Recreation, Floodplain Protection, Farmland & Historic Preservation Trust Fund (\u201cTrust...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "_____________________ Roll Call: (jj) SKILLS ENHANCEMENT AFTER SCHOOL PROGRAM \u2013 THURGOOD MARSHALL SCHOOL RESOLVED, that the Irvington Board of Education accepts the recommendation of the Superintendent of Schools and approves the appointment of Jennifer Bock, Ceola Nessmith McRae and Ashley Azumendi to serve as teacher...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "eed64157517d8d6b",
-   "district": "Allendale Borough School District",
+   "id": "10bcbb8b8e0c04a0",
+   "district": "Irvington Township School District",
    "state": "NJ",
-   "leaid": "3400750",
+   "leaid": "3407680",
    "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
+   "meeting": "12/16/2026 Board Meeting Agenda",
+   "date": "2026-12-16",
+   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
    "categories": [
-    "Funding"
+    "New positions"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "teacher assistant"
    ],
-   "snippet": "...Honorable Mayor Amy Wilcyznski Borough of Allendale Re: 2026 Bergen County Open Space Trust Fund County Program, Allendale Land Acquisition and Preservation \u2013 Grant Award of $421,360.00 Dear Mayor Wilcynzski, The Board of County Commissioners granted final approval to a grant award for the above-referenced 2026 Open S...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "...school \u2013 Security Officer Non-Bargaining (e) Niclese St. Louis Return to work from Extension of Unpaid FMLA Effective November 3, 2026 Union Middle \u2013 Bilingual Teacher Assistant (f) Raymond Caldwell Returned to work from Paid Medical Leave of Effective 11/18/2026 Computer Technician - Media Services ACTION: Motion by:...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "2c6605286f904c54",
-   "district": "Allendale Borough School District",
-   "state": "NJ",
-   "leaid": "3400750",
+   "id": "2f581fa5e9598891",
+   "district": "Provo School District",
+   "state": "UT",
+   "leaid": "4900810",
    "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
+   "meeting": "Board meeting",
+   "date": "2026-12-08",
+   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
    "categories": [
-    "Funding"
+    "New positions"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "paraprofessionals"
    ],
-   "snippet": "...d Grant Agreement, with his signature, will be returned to you afterwards along with instructions for project completion. Please note that this 2026 Trust Fund grant award expires on December 2nd, 2028; that is, use of the grant for the approved project is to be completed by or about that date....",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "Speech, occupational therapy and other service levels would be redistributed as student caseloads change. Teachers and paraprofessionals assigned to the relocating classrooms would generally move with their classrooms. Behavioral-support resources could also be deployed as needed....",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "7e25cb9967ebc463",
-   "district": "Allendale Borough School District",
-   "state": "NJ",
-   "leaid": "3400750",
+   "id": "203ee5628d1c5d4c",
+   "district": "Provo School District",
+   "state": "UT",
+   "leaid": "4900810",
    "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
+   "meeting": "Board meeting",
+   "date": "2026-12-08",
+   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
    "categories": [
-    "Funding"
+    "New positions"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "paraprofessionals"
    ],
-   "snippet": "...ccordance with required documentation as stated in the Trust Fund Grant Agreement and/or as determined by the County of Bergen. Please note that the Trust Fund grant award of $421,360.00 is equivalent to 92% of the prospective purchase price of $458,000.00, based on the review and average of the appraisal(s). Should th...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "disruption of student routines; reduced ability for specialized teachers and paraprofessionals to support one another. The parent highlighted existing opportunities at Provo Peaks, including adaptive PE, Special Olympics, peer interaction and specialized supports, and asked the Board not to approve the move....",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "6d573a6ea3589390",
-   "district": "Allendale Borough School District",
-   "state": "NJ",
-   "leaid": "3400750",
+   "id": "24bf0d532d303d0f",
+   "district": "Provo School District",
+   "state": "UT",
+   "leaid": "4900810",
    "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
+   "meeting": "Board meeting",
+   "date": "2026-12-08",
+   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
    "categories": [
-    "Funding"
+    "New positions"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "paraprofessional"
    ],
-   "snippet": "2600305 TRUST FUND ACCOUNT: 03-200-56-130-910 GRANT AWARD: $421,360 RESOLUTION:...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "Concerns included: limited paraprofessional staffing; insufficient training;...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "1a0b7cfc4defc95f",
-   "district": "Allendale Borough School District",
-   "state": "NJ",
-   "leaid": "3400750",
+   "id": "91b6a022097cbf92",
+   "district": "Provo School District",
+   "state": "UT",
+   "leaid": "4900810",
    "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
+   "meeting": "Board meeting",
+   "date": "2026-12-08",
+   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
    "categories": [
     "Funding"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "title i"
    ],
-   "snippet": "...executed contract and a certified copy of the municipal resolution authorizing acquisition of the property; and WHEREAS, the County has agreed to a Trust Fund grant award to assist in this open space preservation initiative, pursuant to County Commissioner Resolution No. 1637-26, passed on December 2nd, 2026, which is...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "...ticipants saw financial and long-term stability advantages in the model. Participants also showed interest in expanding Spanish DLI opportunities at additional Title I schools. [01:29:16] Need for Financial and Logistical Analysis of DLI Options Board members said eventual decisions should include clearer information a...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   },
   {
-   "id": "1f9a249576206744",
-   "district": "Allendale Borough School District",
-   "state": "NJ",
-   "leaid": "3400750",
+   "id": "ea0c01f2fcd3aa23",
+   "district": "Provo School District",
+   "state": "UT",
+   "leaid": "4900810",
    "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
+   "meeting": "Board meeting",
+   "date": "2026-12-08",
+   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
    "categories": [
     "Funding"
    ],
    "hot": false,
    "terms": [
-    "grant award"
+    "title i"
    ],
-   "snippet": "...he property determines that the actual amount of acreage acquired is less than the amount outlined in Attachment B, the County reserves the right to reduce its grant award on a per acre basis, unless the variation in the amount of acreage is determined by the County to be de minimus; and WHEREAS, the County and the Mun...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "d7347faf8f3dd719",
-   "district": "Allendale Borough School District",
-   "state": "NJ",
-   "leaid": "3400750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...pace Trust Fund Contribution: ___________________________ Other Municipal Funds:_________________________________________________ Past Bergen County Trust Fund Grant Award:______________________________ Other Available Sources &Amounts of Grants and Donations:_________________ The following municipal financial document...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "a7a0c6cb1c6a22c5",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...D, that the Mayor and Council of the Borough of Allendale wish to enter into a grant agreement with the County of Bergen for the purpose of using a $421,360.00 grant award from the 2026 Funding Round of the Bergen County Open Space, Recreation, Floodplain Protection, Farmland & Historic Preservation Trust Fund (\u201cTrust...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "eed64157517d8d6b",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...Honorable Mayor Amy Wilcyznski Borough of Allendale Re: 2026 Bergen County Open Space Trust Fund County Program, Allendale Land Acquisition and Preservation \u2013 Grant Award of $421,360.00 Dear Mayor Wilcynzski, The Board of County Commissioners granted final approval to a grant award for the above-referenced 2026 Open S...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "2c6605286f904c54",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...d Grant Agreement, with his signature, will be returned to you afterwards along with instructions for project completion. Please note that this 2026 Trust Fund grant award expires on December 2nd, 2028; that is, use of the grant for the approved project is to be completed by or about that date....",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "7e25cb9967ebc463",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...ccordance with required documentation as stated in the Trust Fund Grant Agreement and/or as determined by the County of Bergen. Please note that the Trust Fund grant award of $421,360.00 is equivalent to 92% of the prospective purchase price of $458,000.00, based on the review and average of the appraisal(s). Should th...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "6d573a6ea3589390",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "2600305 TRUST FUND ACCOUNT: 03-200-56-130-910 GRANT AWARD: $421,360 RESOLUTION:...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "1a0b7cfc4defc95f",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...executed contract and a certified copy of the municipal resolution authorizing acquisition of the property; and WHEREAS, the County has agreed to a Trust Fund grant award to assist in this open space preservation initiative, pursuant to County Commissioner Resolution No. 1637-26, passed on December 2nd, 2026, which is...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "1f9a249576206744",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...he property determines that the actual amount of acreage acquired is less than the amount outlined in Attachment B, the County reserves the right to reduce its grant award on a per acre basis, unless the variation in the amount of acreage is determined by the County to be de minimus; and WHEREAS, the County and the Mun...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "d7347faf8f3dd719",
-   "district": "Allendale County School District",
-   "state": "SC",
-   "leaid": "4500750",
-   "source": "Board meeting",
-   "meeting": "December 17, 2026 Mayor & Council Regular Meeting",
-   "date": "2026-12-17",
-   "url": "https://www.allendalenj.gov/media/qv4bj1nj/12172026-mc-meeting-agenda-packet-website-only.pdf",
-   "categories": [
-    "Funding"
-   ],
-   "hot": false,
-   "terms": [
-    "grant award"
-   ],
-   "snippet": "...pace Trust Fund Contribution: ___________________________ Other Municipal Funds:_________________________________________________ Past Bergen County Trust Fund Grant Award:______________________________ Other Available Sources &Amounts of Grants and Donations:_________________ The following municipal financial document...",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "snippet": "...ed DLI from the perspective of different stakeholder groups rather than mixed tables. Representatives from non-DLI schools noted that most of their schools are Title I schools while most current DLI sites are not. Several participants said Spanish would be the language they would most likely support if DLI were offered...",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   }
  ]
 }
