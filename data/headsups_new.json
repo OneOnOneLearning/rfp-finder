@@ -1,215 +1,35 @@
 {
- "updated": "2026-12-18T11:27:51+00:00",
+ "updated": "2026-12-19T12:09:19+00:00",
  "items": [
   {
-   "id": "1ab690b42a82f4dc",
-   "district": "Wyoming Public Schools",
+   "id": "ac3b05b9584458ac",
+   "district": "White Hall School District",
+   "state": "AR",
+   "leaid": "0514140",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-19",
+   "url": "https://www.whitehallsd.org/page/federal-programs",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "federal programs"
+   ],
+   "snippet": "Federal Programs | White Hall School District Skip to content...",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "id": "1eef59f2e290843d",
+   "district": "Onsted Community Schools",
    "state": "MI",
-   "leaid": "2636570",
+   "leaid": "2626520",
    "source": "Board meeting",
-   "meeting": "PDF File 12.14.26 Board Briefs",
-   "date": "2026-12-14",
-   "url": "https://wyomingps.org/downloads/board-briefs/2026-board-briefs/12.14.26_board_briefs.pdf",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "interventionist"
-   ],
-   "snippet": "...6 James Navarro, Para @ ECC, Eff 11/17/26 Jessica Gomez, Para @ PKVW, Eff 12/7/26 Madeline Mast, Student Advocate @ West, Eff 12/1/26 Meaghan Jeurink, Academic Interventionist @ OP, Eff 1/4/27 Monica Hernandez, Academic Interventionist @ West, Eff 1/4/27 Shaylee Belkowski, Custodian @ WHS, Eff 11/17/26 Position Changes...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "b69699ee0f0942ef",
-   "district": "Wyoming Public Schools",
-   "state": "MI",
-   "leaid": "2636570",
-   "source": "Board meeting",
-   "meeting": "PDF File 12.14.26 Board Briefs",
-   "date": "2026-12-14",
-   "url": "https://wyomingps.org/downloads/board-briefs/2026-board-briefs/12.14.26_board_briefs.pdf",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "interventionist"
-   ],
-   "snippet": "...athy Boone, WIS Food Service, Eff 11/16/26 Mitchell Dahlstrom, 1st Grade Teacher @ West, Eff 11/16/26 Leaves of Absence: Bus Driver, FMLA, Eff 12/2/26-TBD PKVW Interventionist, FMLA, Eff 1/4/27 - Up to 12 weeks WJH Para, FMLA, Eff 10/30/26 - 10/29/27 Intermittent WJH Teacher, FMLA, Eff 11/16/26-TBD WHS Secretary, FMLA,...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "5f61b3b68e1ef9cb",
-   "district": "Irvington Township School District",
-   "state": "NJ",
-   "leaid": "3407680",
-   "source": "Board meeting",
-   "meeting": "12/16/2026 Board Meeting Agenda",
-   "date": "2026-12-16",
-   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
-   "categories": [
-    "Competitor"
-   ],
-   "hot": true,
-   "terms": [
-    "kaplan"
-   ],
-   "snippet": "DONORS CHOOSE-THURGOOD MARSHALL SCHOOL 107. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 UNIVERSITY ELEMENTARY SCHOOL 108. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 AUGUSTA PRESCHOOL ACADEMY 109. CLASSROOM FURNITURE PURCHAS...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "142633c82bbedaae",
-   "district": "Irvington Township School District",
-   "state": "NJ",
-   "leaid": "3407680",
-   "source": "Board meeting",
-   "meeting": "12/16/2026 Board Meeting Agenda",
-   "date": "2026-12-16",
-   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
-   "categories": [
-    "Competitor"
-   ],
-   "hot": true,
-   "terms": [
-    "kaplan"
-   ],
-   "snippet": "...ASSROOM FURNITURE PURCHASE (LAKESHORE LEARNING MATERIALS) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 THURGOOD MARSHALL ELEMENTARY SCHOOL 110. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY) \u2013 EARLY CHILDHOOD DEPARTMENT \u2013 MADISON AVENUE ELEMENTARY SCHOOL 111. CLASSROOM FURNITURE PURCHASE (KAPLAN EARLY LEARNING COMPANY)...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "41ff7ccc75dfadc9",
-   "district": "Irvington Township School District",
-   "state": "NJ",
-   "leaid": "3407680",
-   "source": "Board meeting",
-   "meeting": "12/16/2026 Board Meeting Agenda",
-   "date": "2026-12-16",
-   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
-   "categories": [
-    "Services"
-   ],
-   "hot": false,
-   "terms": [
-    "academic intervention"
-   ],
-   "snippet": "__________________________ Roll Call: VIRTUAL BOARD MEETING DECEMBER 16, 2026 22 ii PERSONNEL DECEMBER 16, 2026 (p) CTE ACADEMIC INTERVENTION SUPPORT FOR ENGLISH LANGUAGE LEARNERS (ELLs) & AT-RISK STUDENTS OFFICE OF ACCOUNTABILITY, ASSESSMENT, & CTE RESOLVED, that the Irvington Board of Education accepts the recommenda...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "01071977cf07650d",
-   "district": "Irvington Township School District",
-   "state": "NJ",
-   "leaid": "3407680",
-   "source": "Board meeting",
-   "meeting": "12/16/2026 Board Meeting Agenda",
-   "date": "2026-12-16",
-   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
-   "categories": [
-    "Services"
-   ],
-   "hot": false,
-   "terms": [
-    "tutoring"
-   ],
-   "snippet": "__________________________ Roll Call: (u) NJSLA AFTER SCHOOL TUTORING AND TEST PREP-GROVE STREET RESOLVED, that the Irvington Board of Education accepts the recommendation of the Superintendent of Schools and appoints Shonda Moore and Kelly Stern to run the NJSLA After School Tutoring and Test Prep. The focus is to pre...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "0e46b0a53a5904b6",
-   "district": "Irvington Township School District",
-   "state": "NJ",
-   "leaid": "3407680",
-   "source": "Board meeting",
-   "meeting": "12/16/2026 Board Meeting Agenda",
-   "date": "2026-12-16",
-   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
-   "categories": [
-    "Services"
-   ],
-   "hot": false,
-   "terms": [
-    "after school program"
-   ],
-   "snippet": "_____________________ Roll Call: (jj) SKILLS ENHANCEMENT AFTER SCHOOL PROGRAM \u2013 THURGOOD MARSHALL SCHOOL RESOLVED, that the Irvington Board of Education accepts the recommendation of the Superintendent of Schools and approves the appointment of Jennifer Bock, Ceola Nessmith McRae and Ashley Azumendi to serve as teacher...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "10bcbb8b8e0c04a0",
-   "district": "Irvington Township School District",
-   "state": "NJ",
-   "leaid": "3407680",
-   "source": "Board meeting",
-   "meeting": "12/16/2026 Board Meeting Agenda",
-   "date": "2026-12-16",
-   "url": "https://irvington.k12.nj.us/wp-content/uploads/2026/12/BA_12-16-2026.pdf",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "teacher assistant"
-   ],
-   "snippet": "...school \u2013 Security Officer Non-Bargaining (e) Niclese St. Louis Return to work from Extension of Unpaid FMLA Effective November 3, 2026 Union Middle \u2013 Bilingual Teacher Assistant (f) Raymond Caldwell Returned to work from Paid Medical Leave of Effective 11/18/2026 Computer Technician - Media Services ACTION: Motion by:...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "2f581fa5e9598891",
-   "district": "Provo School District",
-   "state": "UT",
-   "leaid": "4900810",
-   "source": "Board meeting",
-   "meeting": "Board meeting",
-   "date": "2026-12-08",
-   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "paraprofessionals"
-   ],
-   "snippet": "Speech, occupational therapy and other service levels would be redistributed as student caseloads change. Teachers and paraprofessionals assigned to the relocating classrooms would generally move with their classrooms. Behavioral-support resources could also be deployed as needed....",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "203ee5628d1c5d4c",
-   "district": "Provo School District",
-   "state": "UT",
-   "leaid": "4900810",
-   "source": "Board meeting",
-   "meeting": "Board meeting",
-   "date": "2026-12-08",
-   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
-   "categories": [
-    "New positions"
-   ],
-   "hot": false,
-   "terms": [
-    "paraprofessionals"
-   ],
-   "snippet": "disruption of student routines; reduced ability for specialized teachers and paraprofessionals to support one another. The parent highlighted existing opportunities at Provo Peaks, including adaptive PE, Special Olympics, peer interaction and specialized supports, and asked the Board not to approve the move....",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "24bf0d532d303d0f",
-   "district": "Provo School District",
-   "state": "UT",
-   "leaid": "4900810",
-   "source": "Board meeting",
-   "meeting": "Board meeting",
-   "date": "2026-12-08",
-   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
+   "meeting": "December, 2026 BOE AGENDA",
+   "date": "2026-12-19",
+   "url": "https://onstedschools-cdn.fxbrt.com/downloads/_news_/december_2026_boe_agenda.pdf",
    "categories": [
     "New positions"
    ],
@@ -217,19 +37,100 @@
    "terms": [
     "paraprofessional"
    ],
-   "snippet": "Concerns included: limited paraprofessional staffing; insufficient training;...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
+   "snippet": "...Athletics Deeandrea Yarbro \u2013 Food Service Cook/ Cashier Carlee Perin \u2013 Middle School Guidance Counselor Administrative Assistant William Binney \u2013 Middle School Paraprofessional Alysa Stiers \u2013 Substitute Food Service DISCUSSION 26-27 # 35 Second Reading - Board Policy Updates (NEOLA) 26-27 #...",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   },
   {
-   "id": "91b6a022097cbf92",
-   "district": "Provo School District",
-   "state": "UT",
-   "leaid": "4900810",
+   "id": "01bfb529af629485",
+   "district": "Benzie County Central School",
+   "state": "MI",
+   "leaid": "2604950",
    "source": "Board meeting",
-   "meeting": "Board meeting",
-   "date": "2026-12-08",
-   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
+   "meeting": "PDF File 12.14.2026 Regular",
+   "date": "2026-12-14",
+   "url": "https://benzieschools.net/downloads/boe/2026-27-minutes/12.14.2026_regular.pdf",
+   "categories": [
+    "New positions"
+   ],
+   "hot": false,
+   "terms": [
+    "paraprofessional"
+   ],
+   "snippet": "\u2022 Josephine Johnston \u2013 Junior Varsity Girls Basketball Coach \u2022 Mark Blazejewski \u2013 Assistant Varsity Girls Basketball Coach \u2022 Jon Grommons \u2013 6.5 Paraprofessional \u2013 Middle/High School \u2022 Jessica Robbins \u2013 Kindergarten Teacher \u2013 Lake Ann Elementary D....",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "id": "eefcc2b57530b57d",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-19",
+   "url": "https://finneytown.org/wp-content/uploads/2022/10/Agenda2210172.pdf",
+   "categories": [
+    "Services"
+   ],
+   "hot": true,
+   "terms": [
+    "extended learning"
+   ],
+   "snippet": "...o the following certified staff members who have performed duties outside of the regular work schedule, originally approved on September 19, 2022: Kayla Miller Extended Learning Opportunities $900.00 Nick Tippenhauer Extended Learning Opportunities $900.00 f) Approval of Family and Medical Leave - Revision* It is recom...",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "id": "3aa8a2e65c481da5",
+   "district": "Finneytown Local School District",
+   "state": "OH",
+   "leaid": "3904733",
+   "source": "Board meeting",
+   "meeting": "Regular Meeting",
+   "date": "2026-12-19",
+   "url": "https://finneytown.org/wp-content/uploads/2022/10/Agenda2210172.pdf",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "esser",
+    "esser iii"
+   ],
+   "snippet": "...e General Fund FY23* It is recommended that the Board approve the following advances from the General Fund: 001-7410-921 General Fund ($9,696.14) 507-5210-9032 ESSER II $9,696.14 Finneytown Local School District Regular Meeting, October 17, 2022 Finneytown Secondary Campus Media Center Page 3 001-7410-921 General Fund...",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "id": "067571786f21fb46",
+   "district": "Port Clinton City School District",
+   "state": "OH",
+   "leaid": "3904465",
+   "source": "Board meeting",
+   "meeting": "July-12-2022-meeting minutes.pdf",
+   "date": "2026-12-19",
+   "url": "https://www.portclinton.com/July-12-2022-Council-Minutes-063022.pdf?t=202508191127140",
+   "categories": [
+    "Funding"
+   ],
+   "hot": false,
+   "terms": [
+    "grant award"
+   ],
+   "snippet": "...3 AUDITOR\u2019S Ordinance 22-22 \u2013 Legislation approving the purchase of $70,000 of playground equipment for Portage Park, and approving Ottawa County Park District grant award of $15, 000 to offset those costs. Ordinance 23-22 - Legislation appropriating an additional $540,014.00 across the City\u2019s General Fund, Fire Levy F...",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "id": "a44db8c2a0f4ab62",
+   "district": "Clyde Consolidated Independent School District",
+   "state": "TX",
+   "leaid": "4814450",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-19",
+   "url": "https://www.clydeisd.org/title-i-school-parent-student-compa",
    "categories": [
     "Funding"
    ],
@@ -237,29 +138,29 @@
    "terms": [
     "title i"
    ],
-   "snippet": "...ticipants saw financial and long-term stability advantages in the model. Participants also showed interest in expanding Spanish DLI opportunities at additional Title I schools. [01:29:16] Need for Financial and Logistical Analysis of DLI Options Board members said eventual decisions should include clearer information a...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
+   "snippet": "Clyde CISD - Title I School Parent Student Compact Skip to main content Title I School Parent Student Compact...",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   },
   {
-   "id": "ea0c01f2fcd3aa23",
-   "district": "Provo School District",
-   "state": "UT",
-   "leaid": "4900810",
-   "source": "Board meeting",
-   "meeting": "Board meeting",
-   "date": "2026-12-08",
-   "url": "https://provo.edu/december-8-2026-board-meeting-summary/",
+   "id": "e9c5289d57ee654b",
+   "district": "Henrico County Public Schools",
+   "state": "VA",
+   "leaid": "5101890",
+   "source": "Budget / plan",
+   "meeting": "Title I / federal programs page",
+   "date": "2026-12-19",
+   "url": "https://www.henricoschools.us/federal-programs",
    "categories": [
     "Funding"
    ],
    "hot": false,
    "terms": [
-    "title i"
+    "federal programs"
    ],
-   "snippet": "...ed DLI from the perspective of different stakeholder groups rather than mixed tables. Representatives from non-DLI schools noted that most of their schools are Title I schools while most current DLI sites are not. Several participants said Spanish would be the language they would most likely support if DLI were offered...",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
+   "snippet": "Henrico County Public Schools - Federal Programs and Foundational Learning Skip to main content Federal Programs and Foundational Learning...",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   }
  ]
 }
